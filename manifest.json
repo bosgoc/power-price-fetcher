@@ -1,0 +1,1841 @@
+{
+  "target_month": "2027-01",
+  "generated_at": "2026-12-31T02:17:38.945595+00:00",
+  "summary": {
+    "total_sources": 34,
+    "downloaded": 33,
+    "not_published_yet": 1,
+    "failed": 0,
+    "validation_counts": {
+      "passed": 23,
+      "passed_pending_visual": 10
+    },
+    "format_counts": {
+      "pdf_text": 19,
+      ".jpg": 1,
+      "pdf_scanned": 6,
+      "pdf_mixed": 3,
+      ".xlsx": 1,
+      ".png": 3
+    },
+    "total_covered_regions": 39,
+    "covered_downloaded": 38
+  },
+  "results": [
+    {
+      "seq": 1,
+      "id": "beijing",
+      "region_name": "北京市",
+      "source": "sgcc",
+      "covered_regions": [
+        "北京市"
+      ],
+      "target_month": "2027-01",
+      "status": "downloaded",
+      "article_title": "2027年1月国网北京市电力公司代理购电价格公示表",
+      "publish_time": "2026-12-28 19:46:56",
+      "article_url": "https://95598.cn/osgweb/ipSupportDetailItems?releaseInfoId=995f61c575dc46a5b0db0387aabc8eaa&partNo=P2019",
+      "download_url": "https://95598.cn/omg-static/99312281971683439116301970933814",
+      "original_filename": "2027年1月国网北京市电力公司代理购电价格公示表.pdf",
+      "saved_filename": "01_北京市_202701_代理购电价格.pdf",
+      "saved_path": "raw/01_北京市_202701_代理购电价格.pdf",
+      "file_ext": ".pdf",
+      "format_priority_score": 80,
+      "entry_path": "sgcc_list",
+      "latest_available_title": "2027年1月国网北京市电力公司代理购电价格公示表",
+      "latest_available_time": "2026-12-28 19:46:56",
+      "candidates_found": [
+        {
+          "kind": "attachment",
+          "idx": 0,
+          "label": "2027年1月国网北京市电力公司代理购电价格公示表.pdf 下载预览",
+          "url": ""
+        }
+      ],
+      "notes": [],
+      "error": null,
+      "validation": {
+        "status": "passed",
+        "detected_ext": ".pdf",
+        "pdf_type": "pdf_text",
+        "page_count": 3,
+        "text_length": 2970,
+        "image_dimensions": null,
+        "sha256": "3067d8dd0e1ed8f607f3f44ca29de97c7f4678f7c1d172e534dce2c4202ac328",
+        "size_bytes": 170874,
+        "topic_ok": true,
+        "month_ok": true,
+        "region_ok": true,
+        "forbidden_hits": [],
+        "matched_region_keyword": "北京",
+        "preview_paths": [],
+        "text_snippet": "国网北京市电力公司代理购电工商业用户电价表 | （执行时间：2027 年1 月1 日-2027 年1 月31 日） | 用电 | 分类 | 电压等级 | 非分时 | 电度电价 | （元/千瓦时） | 其中 | 分时电度电价（元/千瓦时） | 容（需）量用电价格 | 代理购电 | 价格 | 上网环节 | 线损电价 | 电度输配 | 电价 | 政府性基 | 金及附加 | 系统 | 运行费 | 折价 | 尖峰 | 高峰 | 平时段 | 低谷 | 最大需量 | （元/千瓦• | 月） | 变压器容量 | （元/千伏 | 安·月） | 公式 | － | 1=2+3+4+5+6 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 工 | 商 | 业 | 用 | 电 | 单 | 一 | 制 | 不满1 千伏 | 0.82817075 | 0.38942000 | 0.01138800 | 0.38000000 | 0.02716875 | 0.02019400 | 1.10465875 | 1.10465875 | 0.82817075 | 0.57894175 | 1-10 千伏 | 0.75817075 | 0.31",
+        "issues": []
+      }
+    },
+    {
+      "seq": 2,
+      "id": "tianjin",
+      "region_name": "天津市",
+      "source": "sgcc",
+      "covered_regions": [
+        "天津市"
+      ],
+      "target_month": "2027-01",
+      "status": "downloaded",
+      "article_title": "国网天津市电力公司关于2027年1月代理购电价格的公告",
+      "publish_time": "2026-12-28 22:05:17",
+      "article_url": "https://95598.cn/osgweb/ipSupportDetailItems?releaseInfoId=99515c6299a4417499f31cf2f7d40225&partNo=P2019",
+      "download_url": "https://95598.cn/omg-static/99112282207546078058301337893975",
+      "original_filename": "国网天津市电力公司关于2027年1月代理购电价格的公告.jpg",
+      "saved_filename": "02_天津市_202701_代理购电价格.jpg",
+      "saved_path": "raw/02_天津市_202701_代理购电价格.jpg",
+      "file_ext": ".jpg",
+      "format_priority_score": 35,
+      "entry_path": "sgcc_list",
+      "latest_available_title": "国网天津市电力公司关于2027年1月代理购电价格的公告",
+      "latest_available_time": "2026-12-28 22:05:17",
+      "candidates_found": [
+        {
+          "kind": "attachment",
+          "idx": 0,
+          "label": "国网天津市电力公司关于2027年1月代理购电价格的公告.jpg 下载预览",
+          "url": ""
+        }
+      ],
+      "notes": [],
+      "error": null,
+      "validation": {
+        "status": "passed_pending_visual",
+        "detected_ext": ".jpg",
+        "pdf_type": null,
+        "page_count": null,
+        "text_length": null,
+        "image_dimensions": "3543x7087",
+        "sha256": "a30e8979d4ce66ba0a34ce671ce79b60aa7fabcc1d9347344990d2a48b4d1570",
+        "size_bytes": 6378970,
+        "topic_ok": true,
+        "month_ok": true,
+        "region_ok": true,
+        "forbidden_hits": [],
+        "matched_region_keyword": "天津",
+        "preview_paths": [
+          "_previews/02_天津市_202701_代理购电价格.jpg"
+        ],
+        "text_snippet": "",
+        "issues": []
+      }
+    },
+    {
+      "seq": 3,
+      "id": "hebei",
+      "region_name": "河北省",
+      "source": "sgcc",
+      "covered_regions": [
+        "河北省"
+      ],
+      "target_month": "2027-01",
+      "status": "downloaded",
+      "article_title": "国网河北省电力有限公司2027年1月代理购电价格公告",
+      "publish_time": "2026-12-28 20:30:00",
+      "article_url": "https://95598.cn/osgweb/ipSupportDetailItems?releaseInfoId=993394b27a5540be9195bd9c6f1c8683&partNo=P2019",
+      "download_url": "https://95598.cn/omg-static/99312282201185028016600693449153",
+      "original_filename": "国网河北省电力有限公司2027年1月代理购电价格公告.pdf",
+      "saved_filename": "03_河北省_202701_代理购电价格.pdf",
+      "saved_path": "raw/03_河北省_202701_代理购电价格.pdf",
+      "file_ext": ".pdf",
+      "format_priority_score": 65,
+      "entry_path": "sgcc_list",
+      "latest_available_title": "国网河北省电力有限公司2027年1月代理购电价格公告",
+      "latest_available_time": "2026-12-28 20:30:00",
+      "candidates_found": [
+        {
+          "kind": "attachment",
+          "idx": 0,
+          "label": "国网河北省电力有限公司2027年1月代理购电价格公告.pdf 下载预览",
+          "url": ""
+        }
+      ],
+      "notes": [],
+      "error": null,
+      "validation": {
+        "status": "passed_pending_visual",
+        "detected_ext": ".pdf",
+        "pdf_type": "pdf_scanned",
+        "page_count": 1,
+        "text_length": 0,
+        "image_dimensions": null,
+        "sha256": "aeca285a92b3206a029585c841aad499ab3b13d086edffd44c95e0c6e87012e3",
+        "size_bytes": 4637138,
+        "topic_ok": true,
+        "month_ok": true,
+        "region_ok": true,
+        "forbidden_hits": [],
+        "matched_region_keyword": "国网河北省电力",
+        "preview_paths": [
+          "_previews/03_河北省_202701_代理购电价格_p1.png"
+        ],
+        "text_snippet": "",
+        "issues": []
+      }
+    },
+    {
+      "seq": 4,
+      "id": "jibei",
+      "region_name": "冀北",
+      "source": "sgcc",
+      "covered_regions": [
+        "冀北"
+      ],
+      "target_month": "2027-01",
+      "status": "downloaded",
+      "article_title": "国网冀北电力有限公司关于2027年1月代理购电价格公告",
+      "publish_time": "2026-12-28 19:38:20",
+      "article_url": "https://95598.cn/osgweb/ipSupportDetailItems?releaseInfoId=99bc75e8c4fe434b9266562f5d21754f&partNo=P2019",
+      "download_url": "https://95598.cn/omg-static/99312281949208666437300325758243",
+      "original_filename": "国网冀北电力有限公司关于2027年1月代理购电价格公告.pdf",
+      "saved_filename": "04_冀北_202701_代理购电价格.pdf",
+      "saved_path": "raw/04_冀北_202701_代理购电价格.pdf",
+      "file_ext": ".pdf",
+      "format_priority_score": 75,
+      "entry_path": "sgcc_list",
+      "latest_available_title": "国网冀北电力有限公司关于2027年1月代理购电价格公告",
+      "latest_available_time": "2026-12-28 19:38:20",
+      "candidates_found": [
+        {
+          "kind": "attachment",
+          "idx": 0,
+          "label": "国网冀北电力有限公司关于2027年1月代理购电价格公告.pdf 下载预览",
+          "url": ""
+        }
+      ],
+      "notes": [],
+      "error": null,
+      "validation": {
+        "status": "passed",
+        "detected_ext": ".pdf",
+        "pdf_type": "pdf_mixed",
+        "page_count": 5,
+        "text_length": 5154,
+        "image_dimensions": null,
+        "sha256": "4afe3eac39e78a34348f24c9a464165a387d61fe4383e1894ad3781ed9a5c9c6",
+        "size_bytes": 219784,
+        "topic_ok": true,
+        "month_ok": true,
+        "region_ok": true,
+        "forbidden_hits": [],
+        "matched_region_keyword": "国网冀北电力",
+        "preview_paths": [],
+        "text_snippet": "- 1 - | 附表1 | 国网冀北电力有限公司代理购电工商业用户电价表 | （执行时间：2027 年1 月1 日-2027 年1 月31 日） | 用电分类 | 电压等级 | 电度用电价格 | （元/千瓦时） | 其中 | 分时电度电价（元/千瓦时） | 容（需）量电价 | 代理购电 | 价格 | 上网环节 | 线损电价 | 电量输配 | 电价 | 系统运行 | 费用 | 政府性基金 | 及附加 | 尖峰时段 | 高峰时段 | 平时段 | 低谷时段 | 深谷时段 | 需量电价 | （元/千瓦·月） | 容量电价 | （元/千 | 伏 | 安·月） | 工商 | 业用 | 电 | 单一制 | 不满1 千伏 | 0.65852475 | 0.406210 | 0.011384 | 0.1803 | 0.036562 0.02406875 | 1.05919723 | 0.92820815 | 0.65852475 | 0.38884135 | 0.36572563 | 1~10 千伏 | 0.63652475 | 0.1583 | 1.03719723 | 0.90620815 | 0.6365",
+        "issues": []
+      }
+    },
+    {
+      "seq": 5,
+      "id": "shanxi",
+      "region_name": "山西省",
+      "source": "sgcc",
+      "covered_regions": [
+        "山西省"
+      ],
+      "target_month": "2027-01",
+      "status": "downloaded",
+      "article_title": "2027年1月电网企业代理购电工商业用户电价价格表",
+      "publish_time": "2026-12-28 20:02:00",
+      "article_url": "https://95598.cn/osgweb/ipSupportDetailItems?releaseInfoId=9991811ce3084eeb80b54286895d7a3d&partNo=P2019",
+      "download_url": "https://95598.cn/omg-static/99312281861925106731800275057066",
+      "original_filename": "2027年1月电网企业代理购电工商业用户电价价格表.pdf",
+      "saved_filename": "05_山西省_202701_代理购电价格.pdf",
+      "saved_path": "raw/05_山西省_202701_代理购电价格.pdf",
+      "file_ext": ".pdf",
+      "format_priority_score": 65,
+      "entry_path": "sgcc_list",
+      "latest_available_title": "2027年1月电网企业代理购电工商业用户电价价格表",
+      "latest_available_time": "2026-12-28 20:02:00",
+      "candidates_found": [
+        {
+          "kind": "attachment",
+          "idx": 0,
+          "label": "2027年1月电网企业代理购电工商业用户电价价格表.pdf 下载预览",
+          "url": ""
+        }
+      ],
+      "notes": [],
+      "error": null,
+      "validation": {
+        "status": "passed_pending_visual",
+        "detected_ext": ".pdf",
+        "pdf_type": "pdf_scanned",
+        "page_count": 1,
+        "text_length": 0,
+        "image_dimensions": null,
+        "sha256": "8d88abe79f1eebc65a0af076e2089de6bd7b87b3900cebbd0542e7364439f212",
+        "size_bytes": 7456102,
+        "topic_ok": true,
+        "month_ok": true,
+        "region_ok": true,
+        "forbidden_hits": [],
+        "matched_region_keyword": null,
+        "preview_paths": [
+          "_previews/05_山西省_202701_代理购电价格_p1.png"
+        ],
+        "text_snippet": "",
+        "issues": []
+      }
+    },
+    {
+      "seq": 6,
+      "id": "shandong",
+      "region_name": "山东省",
+      "source": "sgcc",
+      "covered_regions": [
+        "山东省"
+      ],
+      "target_month": "2027-01",
+      "status": "downloaded",
+      "article_title": "国网山东省电力公司2027年1月代理购电价格",
+      "publish_time": "2026-12-28 21:31:12",
+      "article_url": "https://95598.cn/osgweb/ipSupportDetailItems?releaseInfoId=99d6b5168dec4ce6bd98d1808c4b35ae&partNo=P2019",
+      "download_url": "https://95598.cn/omg-static/99312282122796425676501341072672",
+      "original_filename": "国网山东省电力公司2027年1月代理购电价格.pdf",
+      "saved_filename": "06_山东省_202701_代理购电价格.pdf",
+      "saved_path": "raw/06_山东省_202701_代理购电价格.pdf",
+      "file_ext": ".pdf",
+      "format_priority_score": 80,
+      "entry_path": "sgcc_list",
+      "latest_available_title": "国网山东省电力公司2027年1月代理购电价格",
+      "latest_available_time": "2026-12-28 21:31:12",
+      "candidates_found": [
+        {
+          "kind": "attachment",
+          "idx": 0,
+          "label": "国网山东省电力公司2027年1月代理购电价格.pdf 下载预览",
+          "url": ""
+        }
+      ],
+      "notes": [],
+      "error": null,
+      "validation": {
+        "status": "passed",
+        "detected_ext": ".pdf",
+        "pdf_type": "pdf_text",
+        "page_count": 1,
+        "text_length": 6431,
+        "image_dimensions": null,
+        "sha256": "d2d73e4e84b04bf8bb159fb7a95133060f6d1ac9212ecaa0165d72c3e245a104",
+        "size_bytes": 526835,
+        "topic_ok": true,
+        "month_ok": true,
+        "region_ok": true,
+        "forbidden_hits": [],
+        "matched_region_keyword": "国网山东省电力",
+        "preview_paths": [],
+        "text_snippet": "国网山东省电力公司 | STATE GRID SHANDONG ELECTRIC POWER COMPANY | 用电分类 | 电压等级 | 电度用电价格 | 执行1.5倍代理工商业购电价格 | 代理工商 | 业上网环 | 节线损费 | 用折价 | 系统运行费用折合度电水平 | 政府性基 | 金及附加 | 输配电价 | 分时电度电价 | 当月平均 | 购电价格 | 0.5倍 | 当月平均 | 购电价格 | 容量补偿 | 电价 | 历史偏差 | 电费折价 | 抽水蓄能 | 容量电费 | 折合度电 | 水平 | 煤电容量 | 电费折合 | 度电水平 | 各类分摊 | 损益折合 | 度电水平 | 尖峰时段 | 高峰时段 | 平时段 | 低谷时段 | 深谷时段 | 需量电价容量电价 | 公式 | 12 |   |   |   |   |   |   |   | 容（需）量电价 | - | 1=2+3+4+5+6+7 | +8+9+10+11+12 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 新能源可持续 | 发展价格结算 | 机制差价结算 | 费用折合度电水平 | 10 | 9 | 11 | 13=2*200%+3+4*200% | +5+6*20",
+        "issues": []
+      }
+    },
+    {
+      "seq": 7,
+      "id": "shanghai",
+      "region_name": "上海市",
+      "source": "sgcc",
+      "covered_regions": [
+        "上海市"
+      ],
+      "target_month": "2027-01",
+      "status": "downloaded",
+      "article_title": "上海市2027年1月代理购电价格表",
+      "publish_time": "2026-12-28 00:00:00",
+      "article_url": "https://95598.cn/osgweb/ipSupportDetailItems?releaseInfoId=998c19bf1fc1403cbf6ccc70eaaa80e0&partNo=P2019",
+      "download_url": "https://95598.cn/omg-static/99312281354636506115401173636274",
+      "original_filename": "2027年1月代理购电公示表-发出.xlsx",
+      "saved_filename": "07_上海市_202701_代理购电价格.xlsx",
+      "saved_path": "raw/07_上海市_202701_代理购电价格.xlsx",
+      "file_ext": ".xlsx",
+      "format_priority_score": 100,
+      "entry_path": "sgcc_list",
+      "latest_available_title": "上海市2027年1月代理购电价格表",
+      "latest_available_time": "2026-12-28 00:00:00",
+      "candidates_found": [
+        {
+          "kind": "attachment",
+          "idx": 0,
+          "label": "2027年1月代理购电公示表-发出.xlsx 下载",
+          "url": ""
+        }
+      ],
+      "notes": [],
+      "error": null,
+      "validation": {
+        "status": "passed",
+        "detected_ext": ".xlsx",
+        "pdf_type": null,
+        "page_count": null,
+        "text_length": 3522,
+        "image_dimensions": null,
+        "sha256": "897c77c9e68939b9edbc8f8b8c4cc070316384c5caa8dc9aca1ec68237013365",
+        "size_bytes": 50869,
+        "topic_ok": true,
+        "month_ok": true,
+        "region_ok": true,
+        "forbidden_hits": [],
+        "matched_region_keyword": "国网上海市电力",
+        "preview_paths": [],
+        "text_snippet": "[Sheet:代理购电价格表（202701）] | 表2：国网上海市电力公司代理购电价格信息表 | （执行时间:2027年1月1日—2027年1月31日） | 单位：万千瓦时，元/千瓦时 | 名称 序号 明细 计算关系 数值 | 电量 1 代理工商业购电电量规模 1=2+3 785300 | 2 其中：采购优先发电电量 2 579000 | 3 采购市场化发电电量 3 206300.00000000003 | 电价 4 代理工商业购电价格 4=5+6 0.433394 | 5 其中：代理购电平均购电价格 5 0.494416 | 6 历史偏差电费折价 6 -0.061022 | 7 上网环节线损费用折价 7 0.01325 | 8 系统运行费用折合度电水平 8=9+10+11+12+13+14+15+16 0.036367 | 9 其中：电价交叉补贴新增损益折合度电水平 9 -0.019125 | 10 辅助服务费用折合度电水平 10 0 | 11",
+        "issues": []
+      }
+    },
+    {
+      "seq": 8,
+      "id": "jiangsu",
+      "region_name": "江苏省",
+      "source": "sgcc",
+      "covered_regions": [
+        "江苏省"
+      ],
+      "target_month": "2027-01",
+      "status": "downloaded",
+      "article_title": "国网江苏省电力有限公司关于2027年1月代理购电工商业用户电价的公告",
+      "publish_time": "2026-12-28 21:40:32",
+      "article_url": "https://95598.cn/osgweb/ipSupportDetailItems?releaseInfoId=99ff1f360c0d4dc5b5ccf1bf0ab5b6d8&partNo=P2019",
+      "download_url": "https://95598.cn/omg-static/99312282159914663457502002090444",
+      "original_filename": "国网江苏省电力有限公司关于2027年1月代理购电工商业用户电价的公告.pdf",
+      "saved_filename": "08_江苏省_202701_代理购电价格.pdf",
+      "saved_path": "raw/08_江苏省_202701_代理购电价格.pdf",
+      "file_ext": ".pdf",
+      "format_priority_score": 80,
+      "entry_path": "sgcc_list",
+      "latest_available_title": "国网江苏省电力有限公司关于2027年1月代理购电工商业用户电价的公告",
+      "latest_available_time": "2026-12-28 21:40:32",
+      "candidates_found": [
+        {
+          "kind": "attachment",
+          "idx": 0,
+          "label": "国网江苏省电力有限公司关于2027年1月代理购电工商业用户电价的公告.pdf 下载预览",
+          "url": ""
+        }
+      ],
+      "notes": [],
+      "error": null,
+      "validation": {
+        "status": "passed",
+        "detected_ext": ".pdf",
+        "pdf_type": "pdf_text",
+        "page_count": 4,
+        "text_length": 4167,
+        "image_dimensions": null,
+        "sha256": "416942516b907bc3a3a9f26b2fc039ff503b5dcad51d2aaa4168fceaaa329c1f",
+        "size_bytes": 304730,
+        "topic_ok": true,
+        "month_ok": true,
+        "region_ok": true,
+        "forbidden_hits": [],
+        "matched_region_keyword": "国网江苏省电力",
+        "preview_paths": [],
+        "text_snippet": "国网江苏省电力有限公司关于2027 年1 月代理购电 | 工商业用户电价的公告 | 各工商业电力用户： | 根据《国家发展改革委关于进一步深化燃煤发电上网电价市场化 | 改革的通知》（发改价格〔2021〕1439 号）、《国家发展改革委办公 | 厅关于进一步做好电网企业代理购电工作的通知》（发改办价格〔2022〕 | 1047 号）、《国家发展改革委关于第四监管周期省级电网输配电价、 | 区域电网输电价格及有关事项的通知》（发改价格〔2026〕1077 号）、 | 《省发展改革委关于进一步做好深化燃煤发电上网电价市场化改革工 | 作的通知》（苏发改价格发〔2021〕1008 号）、《关于优化工商业分 | 时电价结构促进新能源消纳降低企业用电成本支持经济社会发展的通 | 知》（苏发改价格发〔2025〕426 号）、《省发展改革委转发国家发展 | 改革委关于第四监管周期省级电网输配电价、区域电网输电价格及有 | 关事项的通知》（苏发改价格发〔2",
+        "issues": []
+      }
+    },
+    {
+      "seq": 9,
+      "id": "zhejiang",
+      "region_name": "浙江省",
+      "source": "sgcc",
+      "covered_regions": [
+        "浙江省"
+      ],
+      "target_month": "2027-01",
+      "status": "downloaded",
+      "article_title": "国网浙江省电力有限公司关于2027年1月代理工商业用户购电价格的公告",
+      "publish_time": "2026-12-28 20:29:34",
+      "article_url": "https://95598.cn/osgweb/ipSupportDetailItems?releaseInfoId=995c5e9979c1406982061eb62f3f1fd9&partNo=P2019",
+      "download_url": "https://95598.cn/omg-static/99312282057834801536601805207052",
+      "original_filename": "国网浙江省电力有限公司关于2027年1月代理工商业用户购电价格的公告.pdf",
+      "saved_filename": "09_浙江省_202701_代理购电价格.pdf",
+      "saved_path": "raw/09_浙江省_202701_代理购电价格.pdf",
+      "file_ext": ".pdf",
+      "format_priority_score": 75,
+      "entry_path": "sgcc_list",
+      "latest_available_title": "国网浙江省电力有限公司关于2027年1月代理工商业用户购电价格的公告",
+      "latest_available_time": "2026-12-28 20:29:34",
+      "candidates_found": [
+        {
+          "kind": "attachment",
+          "idx": 0,
+          "label": "国网浙江省电力有限公司关于2027年1月代理工商业用户购电价格的公告.pdf 下载预览",
+          "url": ""
+        }
+      ],
+      "notes": [],
+      "error": null,
+      "validation": {
+        "status": "passed",
+        "detected_ext": ".pdf",
+        "pdf_type": "pdf_mixed",
+        "page_count": 7,
+        "text_length": 4939,
+        "image_dimensions": null,
+        "sha256": "7fd3cbf9f0ac6b820c5f40c0fe772036b0f74d95c381abd029be4c0f5412e6f1",
+        "size_bytes": 413982,
+        "topic_ok": true,
+        "month_ok": true,
+        "region_ok": true,
+        "forbidden_hits": [],
+        "matched_region_keyword": "国网浙江省电力",
+        "preview_paths": [],
+        "text_snippet": "1 | 国网浙江省电力有限公司关于2027年1月 | 代理工商业用户购电价格的公告 | 各工商业电力用户： | 按照《国家发展改革委办公厅关于进一步做好电网企业代理购电工作的通知》(发改办价格〔2022〕 | 1047号）、《省发展改革委关于明确工商业用户电价构成中部分费用预测及清算相关事宜的函》（浙 | 发改价格函〔2023〕301号）、《省发展改革委浙江能源监管办省能源局关于煤电容量电价机制执 | 行有关事项的通知》（浙发改价格〔2023〕326号）、《省发展改革委关于明确工商业用户电价构成 | 中部分费用预测及清算相关事宜的补充通知》（浙发改价格函〔2024〕170号）、《省发展改革委员 | 会省能源局关于完善电网企业代理购电价格形成机制的通知》（浙发改能源〔2025〕108号）、《国 | 家发展改革委国家能源局关于建立煤电容量电价机制的通知》（发改价格〔2023〕1501号）、《省发 | 展改革委省能源局关于印发<浙江省新能",
+        "issues": []
+      }
+    },
+    {
+      "seq": 10,
+      "id": "anhui",
+      "region_name": "安徽省",
+      "source": "sgcc",
+      "covered_regions": [
+        "安徽省"
+      ],
+      "target_month": "2027-01",
+      "status": "downloaded",
+      "article_title": "国网安徽省电力有限公司2027年1月代理购电价格公告",
+      "publish_time": "2026-12-28 20:35:09",
+      "article_url": "https://95598.cn/osgweb/ipSupportDetailItems?releaseInfoId=9999b0b7cdd440e0a6ed06f2d68de92b&partNo=P2019",
+      "download_url": "https://95598.cn/omg-static/99312282098401780386400489484684",
+      "original_filename": "国网安徽省电力有限公司2027年1月代理购电价格公告.pdf",
+      "saved_filename": "10_安徽省_202701_代理购电价格.pdf",
+      "saved_path": "raw/10_安徽省_202701_代理购电价格.pdf",
+      "file_ext": ".pdf",
+      "format_priority_score": 80,
+      "entry_path": "sgcc_list",
+      "latest_available_title": "国网安徽省电力有限公司2027年1月代理购电价格公告",
+      "latest_available_time": "2026-12-28 20:35:09",
+      "candidates_found": [
+        {
+          "kind": "attachment",
+          "idx": 0,
+          "label": "国网安徽省电力有限公司2027年1月代理购电价格公告.pdf 下载预览",
+          "url": ""
+        }
+      ],
+      "notes": [],
+      "error": null,
+      "validation": {
+        "status": "passed",
+        "detected_ext": ".pdf",
+        "pdf_type": "pdf_text",
+        "page_count": 2,
+        "text_length": 3320,
+        "image_dimensions": null,
+        "sha256": "c3a04ffebf4aa97a7794f069443cc952e642bde5a574cea0300eea2728b3eba2",
+        "size_bytes": 116021,
+        "topic_ok": true,
+        "month_ok": true,
+        "region_ok": true,
+        "forbidden_hits": [],
+        "matched_region_keyword": "国网安徽省电力",
+        "preview_paths": [],
+        "text_snippet": "国网安徽省电力有限公司代理购电工商业用户电价表 | （执行时间：2027年1月） | 用电分类 | 电压等级 | 非分时电度电价 | （元/千瓦时） | 其中 | 分时电度电价（元/千瓦时） | 容（需）量用电价格 | 代理购 | 电价格 | 上网环节 | 线损费用 | 电度输配 | 电价 | 系统运 | 行费用 | 政府性基 | 金及附加 | 尖峰   | 时段 | 1、7-9、12月 | 高峰 | 平时段 | 低谷时段 | 深谷时段 | 最大需量（元/ | 千瓦·月） | 变压器容量（元/ | 千伏安·月） | 公式 | － | 1=2+3+4+5+6 | 2 | 3 | 4 | 5 | 6 | 7=（2+4）× | （1+84.3%）× | （1+20%） | +3+5+6 | 8=（2+4）× | （1+84.3%） | +3+5+6 | 9=1 | 10=（2+4）× | （1-61.8%） | +3+5+6 | 11=（2+4）× | （1-61.8%）× | （1-20%） | +3+5+6 | 12 | 13 | 工商业 | 用电 | 单一制 | 不满1千伏 | 0.6815  | 0.39141  | 0.01",
+        "issues": []
+      }
+    },
+    {
+      "seq": 11,
+      "id": "fujian",
+      "region_name": "福建省",
+      "source": "sgcc",
+      "covered_regions": [
+        "福建省"
+      ],
+      "target_month": "2027-01",
+      "status": "downloaded",
+      "article_title": "福建工商业代理购电价格（2027年1月）",
+      "publish_time": "2026-12-28 20:24:02",
+      "article_url": "https://95598.cn/osgweb/ipSupportDetailItems?releaseInfoId=9930d0f4e3ec457a8a3d921cd6e3a059&partNo=P2019",
+      "download_url": "https://95598.cn/omg-static/99312282090210966796802100830025",
+      "original_filename": "国网福建省电力有限公司代理购电价格表（2027年1月1日-2027年1月31日）.pdf",
+      "saved_filename": "11_福建省_202701_代理购电价格.pdf",
+      "saved_path": "raw/11_福建省_202701_代理购电价格.pdf",
+      "file_ext": ".pdf",
+      "format_priority_score": 80,
+      "entry_path": "sgcc_list",
+      "latest_available_title": "福建工商业代理购电价格（2027年1月）",
+      "latest_available_time": "2026-12-28 20:24:02",
+      "candidates_found": [
+        {
+          "kind": "attachment",
+          "idx": 0,
+          "label": "国网福建省电力有限公司代理购电价格表（2027年1月1日-2027年1月31日）.pdf 下载预览",
+          "url": ""
+        }
+      ],
+      "notes": [],
+      "error": null,
+      "validation": {
+        "status": "passed",
+        "detected_ext": ".pdf",
+        "pdf_type": "pdf_text",
+        "page_count": 2,
+        "text_length": 2231,
+        "image_dimensions": null,
+        "sha256": "2b60110ec3a147d9f62ff40b2b990a3b6ca07c8242e808689babd8d6f14608a5",
+        "size_bytes": 201186,
+        "topic_ok": true,
+        "month_ok": true,
+        "region_ok": true,
+        "forbidden_hits": [],
+        "matched_region_keyword": "国网福建省电力",
+        "preview_paths": [],
+        "text_snippet": "附表1 | 国网福建省电力有限公司代理购电工商业用户电价表 | （执行时间：2027年1月1日-2027年1月31日） | 用电分类 | 电压等级 | 非分时电量电价（元/千瓦时） | 分时电量电价（元/千瓦时） | 容（需）量电价 | 代理购电价格上网环节线损电价 | 电度输配电价 | 政府性基金及附加 | 系统运行费折价 | 尖峰时段 | 峰时段 | 平时段 | 谷时段 | 需量电价（元/千瓦•月） | 容量电价（元/千伏安·月） | 公式 | － | 1=2+3+4+5+6 | 2 | 3 | 4 | 5 | 6 | 7=2× | （1+80%） | +3+4+5+6 | 8=2×（1+58%） | +3+4+5+6 | 9=2+3+4+5+6 | 10=2×（1- | 63%）+3+4+5+6 | 11 | 12 | 工商业 | 单一制 | 不满1千伏 | 0.68186775 | 0.398591  | 0.014041  | 0.183300  | 0.02766875 | 0.058267  | - | 0.91305053 | 0.68186775  | 0.4",
+        "issues": []
+      }
+    },
+    {
+      "seq": 12,
+      "id": "hubei",
+      "region_name": "湖北省",
+      "source": "sgcc",
+      "covered_regions": [
+        "湖北省"
+      ],
+      "target_month": "2027-01",
+      "status": "downloaded",
+      "article_title": "国网湖北省电力有限公司2027年1月代理购电",
+      "publish_time": "2026-12-28 23:34:37",
+      "article_url": "https://95598.cn/osgweb/ipSupportDetailItems?releaseInfoId=99c51c05061444b6b936a174ddde88c0&partNo=P2019",
+      "download_url": "https://95598.cn/omg-static/99312282322866685897700333777320",
+      "original_filename": "国网湖北省电力有限公司2027年1月代理购电.pdf",
+      "saved_filename": "12_湖北省_202701_代理购电价格.pdf",
+      "saved_path": "raw/12_湖北省_202701_代理购电价格.pdf",
+      "file_ext": ".pdf",
+      "format_priority_score": 65,
+      "entry_path": "sgcc_list",
+      "latest_available_title": "国网湖北省电力有限公司2027年1月代理购电",
+      "latest_available_time": "2026-12-28 23:34:37",
+      "candidates_found": [
+        {
+          "kind": "attachment",
+          "idx": 0,
+          "label": "国网湖北省电力有限公司2027年1月代理购电.pdf 下载预览",
+          "url": ""
+        }
+      ],
+      "notes": [],
+      "error": null,
+      "validation": {
+        "status": "passed_pending_visual",
+        "detected_ext": ".pdf",
+        "pdf_type": "pdf_scanned",
+        "page_count": 1,
+        "text_length": 0,
+        "image_dimensions": null,
+        "sha256": "b790f6667d3d4a8cb2dd9b4ec14c54aa67e8bd3e0cdc8fed4675accd84d17d0e",
+        "size_bytes": 596061,
+        "topic_ok": true,
+        "month_ok": true,
+        "region_ok": true,
+        "forbidden_hits": [],
+        "matched_region_keyword": "国网湖北省电力",
+        "preview_paths": [
+          "_previews/12_湖北省_202701_代理购电价格_p1.png"
+        ],
+        "text_snippet": "",
+        "issues": []
+      }
+    },
+    {
+      "seq": 13,
+      "id": "hunan",
+      "region_name": "湖南省",
+      "source": "sgcc",
+      "covered_regions": [
+        "湖南省"
+      ],
+      "target_month": "2027-01",
+      "status": "downloaded",
+      "article_title": "2027年1月代理购电电价",
+      "publish_time": "2026-12-28 19:55:46",
+      "article_url": "https://95598.cn/osgweb/ipSupportDetailItems?releaseInfoId=9918b8c9b85743a4935e423b95d23fe9&partNo=P2019",
+      "download_url": "https://95598.cn/omg-static/99112281969294094859200090024726",
+      "original_filename": "2027年1月代理购电电价.png",
+      "saved_filename": "13_湖南省_202701_代理购电价格.png",
+      "saved_path": "raw/13_湖南省_202701_代理购电价格.png",
+      "file_ext": ".png",
+      "format_priority_score": 40,
+      "entry_path": "sgcc_list",
+      "latest_available_title": "2027年1月代理购电电价",
+      "latest_available_time": "2026-12-28 19:55:46",
+      "candidates_found": [
+        {
+          "kind": "attachment",
+          "idx": 0,
+          "label": "2027年1月代理购电电价.png 下载预览",
+          "url": ""
+        }
+      ],
+      "notes": [],
+      "error": null,
+      "validation": {
+        "status": "passed_pending_visual",
+        "detected_ext": ".png",
+        "pdf_type": null,
+        "page_count": null,
+        "text_length": null,
+        "image_dimensions": "3023x6867",
+        "sha256": "47e188b5bc76ba7badfaf9d071b80b79446def091a05b13c8eef13dc70baf551",
+        "size_bytes": 849778,
+        "topic_ok": true,
+        "month_ok": true,
+        "region_ok": true,
+        "forbidden_hits": [],
+        "matched_region_keyword": null,
+        "preview_paths": [
+          "_previews/13_湖南省_202701_代理购电价格.png"
+        ],
+        "text_snippet": "",
+        "issues": []
+      }
+    },
+    {
+      "seq": 14,
+      "id": "henan",
+      "region_name": "河南省",
+      "source": "sgcc",
+      "covered_regions": [
+        "河南省"
+      ],
+      "target_month": "2027-01",
+      "status": "downloaded",
+      "article_title": "国网河南省电力公司2027年1月代理购电价格公告",
+      "publish_time": "2026-12-29 19:20:37",
+      "article_url": "https://95598.cn/osgweb/ipSupportDetailItems?releaseInfoId=99510efc31ca422a9ead6cadd1d1b694&partNo=P2019",
+      "download_url": "https://95598.cn/omg-static/99312291926498413504100390027468",
+      "original_filename": "2027年1月代理购电价格公示.pdf",
+      "saved_filename": "14_河南省_202701_代理购电价格.pdf",
+      "saved_path": "raw/14_河南省_202701_代理购电价格.pdf",
+      "file_ext": ".pdf",
+      "format_priority_score": 80,
+      "entry_path": "sgcc_list",
+      "latest_available_title": "国网河南省电力公司2027年1月代理购电价格公告",
+      "latest_available_time": "2026-12-29 19:20:37",
+      "candidates_found": [
+        {
+          "kind": "attachment",
+          "idx": 0,
+          "label": "2027年1月代理购电价格公示.pdf 下载预览",
+          "url": ""
+        }
+      ],
+      "notes": [],
+      "error": null,
+      "validation": {
+        "status": "passed",
+        "detected_ext": ".pdf",
+        "pdf_type": "pdf_text",
+        "page_count": 1,
+        "text_length": 1247,
+        "image_dimensions": null,
+        "sha256": "c53227e03a38d8fe9d0e6afd20f54613b10ac90b244fd75d155dbc0b3f8c6a65",
+        "size_bytes": 2984184,
+        "topic_ok": true,
+        "month_ok": true,
+        "region_ok": true,
+        "forbidden_hits": [],
+        "matched_region_keyword": "国网河南省电力",
+        "preview_paths": [],
+        "text_snippet": "国网河南省电力公司 | 关于202 年月代理工商业用户购电价格的公告 | 7 | 1 | 表1 | 国网河南省电力公司代理购电工商业用户电价表 | （执行时间：2027年1月1日-2027年1月31日） | 注 1.电网企业代理购电工商业用户电价由代理购电价格、上网环节线损电价、电度输配电 | 价、系统运行费折价、政府性基金及附加组成，按照河南省发改委《关于转发<国家发展改 | 革委关于第四监管周期省级电网输配电价、区域电网输电价格及有关事项的通知>的通知》 | （豫发改价管〔2026〕506号）有关规定执行。其中政府性基金及附加包含：国家重大水利 | 工程建设基金0.3189375分/千瓦时、可再生能源电价附加1.9分/千瓦时、大中型水库移民 | 后期扶持基金0.62分/千瓦时、地方水库移民后期扶持基金0.05分/千瓦时。 | 2.分时电度用电价格在电度用电价格基础上根据河南省发展和改革委员会《关于调整工商 | 业分时电价有关事项的通知》（豫",
+        "issues": []
+      }
+    },
+    {
+      "seq": 15,
+      "id": "jiangxi",
+      "region_name": "江西省",
+      "source": "sgcc",
+      "covered_regions": [
+        "江西省"
+      ],
+      "target_month": "2027-01",
+      "status": "downloaded",
+      "article_title": "国网江西省电力有限公司2027年1月代理购电工商业用户电价",
+      "publish_time": "2026-12-28 20:06:36",
+      "article_url": "https://95598.cn/osgweb/ipSupportDetailItems?releaseInfoId=99c1f4a1616846acac6e90161a15e88d&partNo=P2019",
+      "download_url": "https://95598.cn/omg-static/99312282078985568960300256937464",
+      "original_filename": "国网江西省电力有限公司2027年1月代理购电工商业用户电价.pdf",
+      "saved_filename": "15_江西省_202701_代理购电价格.pdf",
+      "saved_path": "raw/15_江西省_202701_代理购电价格.pdf",
+      "file_ext": ".pdf",
+      "format_priority_score": 75,
+      "entry_path": "sgcc_list",
+      "latest_available_title": "国网江西省电力有限公司2027年1月代理购电工商业用户电价",
+      "latest_available_time": "2026-12-28 20:06:36",
+      "candidates_found": [
+        {
+          "kind": "attachment",
+          "idx": 0,
+          "label": "国网江西省电力有限公司2027年1月代理购电工商业用户电价.pdf 下载预览",
+          "url": ""
+        }
+      ],
+      "notes": [],
+      "error": null,
+      "validation": {
+        "status": "passed",
+        "detected_ext": ".pdf",
+        "pdf_type": "pdf_mixed",
+        "page_count": 2,
+        "text_length": 2296,
+        "image_dimensions": null,
+        "sha256": "0e6fa54f1888a1349ebc0d843476a99ccde2e8d15de66539a3335bcf9064c438",
+        "size_bytes": 1244125,
+        "topic_ok": true,
+        "month_ok": true,
+        "region_ok": true,
+        "forbidden_hits": [],
+        "matched_region_keyword": "国网江西省电力",
+        "preview_paths": [],
+        "text_snippet": "国网江西省电力有限公司代理购电工商业用户电价表 | （执行时间：2027 年1 月1 日-2027 年1 月31 日） | 用电 | 分类 | 电压等级 | 电度用电价 | 格（元/千瓦 | 时） | 其中 | 分时电度用电价格（元/千瓦时） | 容（需）量用电价 | 格 | 代理购电 | 价格 | 上网环节 | 线损电价 | 电度输 | 配电价 | 系统运行 | 费折价 | 政府性基 | 金及附加 | 尖峰时段 | 高峰时段 | 平时段 | 低谷时段 | 深谷 | 时段 | 最大需 | 量（元/ | 千 | 瓦·月） | 变压器 | 容量（元 | /千伏 | 安·月） | 工 | 商 | 业 | 用 | 电 | 单 | 一 | 制 | 不满1 千伏 | 0.6946525 | 0.397858 0.015433 | 0.1916 | 0.063009 0.0267525 | 1.0129389 0.9333673 0.6946525 0.4559377 | - | - | - | 1-10 千伏 | 0.6746525 | 0.1716 | 0.9929389 0.9133673 0.6746525 0.4",
+        "issues": []
+      }
+    },
+    {
+      "seq": 16,
+      "id": "sichuan",
+      "region_name": "四川省",
+      "source": "sgcc",
+      "covered_regions": [
+        "四川省"
+      ],
+      "target_month": "2027-01",
+      "status": "downloaded",
+      "article_title": "2027年1月四川省代理购电工商业电价表",
+      "publish_time": "2026-12-28 00:00:00",
+      "article_url": "https://95598.cn/osgweb/ipSupportDetailItems?releaseInfoId=99d1673b26d149a58c08653590f7d7ee&partNo=P2019",
+      "download_url": "https://95598.cn/omg-static/99312281740229977906101510810076",
+      "original_filename": "国网四川省电力公司代理购电价格公告1月.pdf",
+      "saved_filename": "16_四川省_202701_代理购电价格.pdf",
+      "saved_path": "raw/16_四川省_202701_代理购电价格.pdf",
+      "file_ext": ".pdf",
+      "format_priority_score": 80,
+      "entry_path": "sgcc_list",
+      "latest_available_title": "2027年1月四川省代理购电工商业电价表",
+      "latest_available_time": "2026-12-28 00:00:00",
+      "candidates_found": [
+        {
+          "kind": "attachment",
+          "idx": 0,
+          "label": "国网四川省电力公司代理购电价格公告1月.pdf 下载预览",
+          "url": ""
+        }
+      ],
+      "notes": [],
+      "error": null,
+      "validation": {
+        "status": "passed",
+        "detected_ext": ".pdf",
+        "pdf_type": "pdf_text",
+        "page_count": 4,
+        "text_length": 4103,
+        "image_dimensions": null,
+        "sha256": "3f177ec1813474e04239e4ae4aaa80dad19fc232a983628fa22f01436e59fadd",
+        "size_bytes": 259679,
+        "topic_ok": true,
+        "month_ok": true,
+        "region_ok": true,
+        "forbidden_hits": [],
+        "matched_region_keyword": "国网四川省电力",
+        "preview_paths": [],
+        "text_snippet": "国网四川省电力公司代理购电价格公告 | 表1 | 四川省省级代理购电工商业用户电价表 | （执行时间：2027 年1 月1 日-2027 年1 月31 日） | 用电分类 | 电压等级 | 非分时电度电价 | （元/千瓦时） | 其中 | 分时电度电价（元/千瓦时） | 容（需）量电价 | 代理购电价 | 格 | 上网环节线 | 损费用 | 电度输配 | 电价 | 政府性基金及附 | 加 | 系统运行费用 | 折价 | 尖峰时段 | 高峰时段 | 平段 | 低谷时段 | 需量电价 | （元/千瓦•月） | 容量电价 | （元/千伏安·月） | 公式 | - | 1=2+3+4+5+6 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9=1 | 10 | 11 | 12 | 工 | 商 | 业 | 用 | 电 | 单 | 一 | 制 | 不满1 千伏 | 0.805398 | 0.471934 | 0.028208 | 0.2563 | 0.04716875 | 0.001787 | 1.259263 | 0.805398 | 0.351533 | 1-10 千伏 | 0.778998 | 0.2299 | 1.217023 | 0.",
+        "issues": []
+      }
+    },
+    {
+      "seq": 17,
+      "id": "chongqing",
+      "region_name": "重庆市",
+      "source": "sgcc",
+      "covered_regions": [
+        "重庆市"
+      ],
+      "target_month": "2027-01",
+      "status": "downloaded",
+      "article_title": "2027年1月国网重庆市电力公司代理购电工商业用户电价表",
+      "publish_time": "2026-12-28 18:08:40",
+      "article_url": "https://95598.cn/osgweb/ipSupportDetailItems?releaseInfoId=99c0a323688c4d428c6002b0d96620b4&partNo=P2019",
+      "download_url": "https://95598.cn/omg-static/99312281807602459282801511704251",
+      "original_filename": "2027年1月国网重庆市电力公司代理购电工商业用户电价表.pdf",
+      "saved_filename": "17_重庆市_202701_代理购电价格.pdf",
+      "saved_path": "raw/17_重庆市_202701_代理购电价格.pdf",
+      "file_ext": ".pdf",
+      "format_priority_score": 80,
+      "entry_path": "sgcc_list",
+      "latest_available_title": "2027年1月国网重庆市电力公司代理购电工商业用户电价表",
+      "latest_available_time": "2026-12-28 18:08:40",
+      "candidates_found": [
+        {
+          "kind": "attachment",
+          "idx": 0,
+          "label": "2027年1月国网重庆市电力公司代理购电工商业用户电价表.pdf 下载预览",
+          "url": ""
+        }
+      ],
+      "notes": [],
+      "error": null,
+      "validation": {
+        "status": "passed",
+        "detected_ext": ".pdf",
+        "pdf_type": "pdf_text",
+        "page_count": 1,
+        "text_length": 1637,
+        "image_dimensions": null,
+        "sha256": "3f81621c38a51894ea20d664e47dfb7c47376933c2c1df6862370e7c63dd5850",
+        "size_bytes": 88317,
+        "topic_ok": true,
+        "month_ok": true,
+        "region_ok": true,
+        "forbidden_hits": [],
+        "matched_region_keyword": "重庆电力",
+        "preview_paths": [],
+        "text_snippet": "附件 | 国网重庆电力有限公司代理购电价格信息表 | （2027年1月） | 单位：万千瓦时，元/千瓦时 | 名称 | 序号 | 明细 | 计算关系 | 数值 | 电量 | 1 | 代理工商业购电电量规模 | 1=2+3 | 235000.00  | 2 | 其中：采购优先发电电量 | 2 | 35840.94  | 3 |       采购市场化发电电量 | 3 | 199159.06  | 电价 | 4 | 代理工商业购电价格 | 4=5+6 | 0.425230  | 5 | 其中：当月平均购电价格 | 5 | 0.411153  | 6 |       历史偏差电费折价 | 6 | 0.014077  | 7 | 代理工商业上网环节线损费用折价 | 7 | 0.018366  | 8 | 系统运行费用折合度电水平 | 8=9+10+11+12+13+14+ | 15+16 | 0.083081  | 9 | 其中：1.辅助服务费用折合度电水平 | 9 | 0  | 10 |       2.抽水蓄能容量电费折合度电水平 | 10 | 0.007650  | 11 |       3.上网环",
+        "issues": []
+      }
+    },
+    {
+      "seq": 18,
+      "id": "liaoning",
+      "region_name": "辽宁省",
+      "source": "sgcc",
+      "covered_regions": [
+        "辽宁省"
+      ],
+      "target_month": "2027-01",
+      "status": "downloaded",
+      "article_title": "2027年1月国网辽宁省电力有限公司代理购电工商业用户电价表",
+      "publish_time": "2026-12-29 09:44:37",
+      "article_url": "https://95598.cn/osgweb/ipSupportDetailItems?releaseInfoId=99b3e5422ee241ea82e369e2c1129399&partNo=P2019",
+      "download_url": "https://95598.cn/omg-static/99312290952107732871100304294155",
+      "original_filename": "2027年1月国网辽宁省电力有限公司代理购电工商业用户电价表.pdf",
+      "saved_filename": "18_辽宁省_202701_代理购电价格.pdf",
+      "saved_path": "raw/18_辽宁省_202701_代理购电价格.pdf",
+      "file_ext": ".pdf",
+      "format_priority_score": 65,
+      "entry_path": "sgcc_list",
+      "latest_available_title": "2027年1月国网辽宁省电力有限公司代理购电工商业用户电价表",
+      "latest_available_time": "2026-12-29 09:44:37",
+      "candidates_found": [
+        {
+          "kind": "attachment",
+          "idx": 0,
+          "label": "2027年1月国网辽宁省电力有限公司代理购电工商业用户电价表.pdf 下载预览",
+          "url": ""
+        }
+      ],
+      "notes": [],
+      "error": null,
+      "validation": {
+        "status": "passed_pending_visual",
+        "detected_ext": ".pdf",
+        "pdf_type": "pdf_scanned",
+        "page_count": 2,
+        "text_length": 0,
+        "image_dimensions": null,
+        "sha256": "3bb9497f8287373c5ed8c4f7f3edb266bc39fa9739c7871ecba76ae8585981d3",
+        "size_bytes": 1092630,
+        "topic_ok": true,
+        "month_ok": true,
+        "region_ok": true,
+        "forbidden_hits": [],
+        "matched_region_keyword": "国网辽宁省电力",
+        "preview_paths": [
+          "_previews/18_辽宁省_202701_代理购电价格_p1.png",
+          "_previews/18_辽宁省_202701_代理购电价格_p2.png"
+        ],
+        "text_snippet": " | ",
+        "issues": []
+      }
+    },
+    {
+      "seq": 19,
+      "id": "jilin",
+      "region_name": "吉林省",
+      "source": "sgcc",
+      "covered_regions": [
+        "吉林省"
+      ],
+      "target_month": "2027-01",
+      "status": "downloaded",
+      "article_title": "国网吉林省电力有限公司2027年1月代理购电工商业用户电价",
+      "publish_time": "2026-12-29 17:05:00",
+      "article_url": "https://95598.cn/osgweb/ipSupportDetailItems?releaseInfoId=99150d2afbea45f69077c600eee590ab&partNo=P2019",
+      "download_url": "https://95598.cn/omg-static/99112291796983664299400863898483",
+      "original_filename": "国网吉林省电力有限公司代理购电工商业用户电价表-2027年1月.png",
+      "saved_filename": "19_吉林省_202701_代理购电价格.png",
+      "saved_path": "raw/19_吉林省_202701_代理购电价格.png",
+      "file_ext": ".png",
+      "format_priority_score": 40,
+      "entry_path": "sgcc_list",
+      "latest_available_title": "国网吉林省电力有限公司2027年1月代理购电工商业用户电价",
+      "latest_available_time": "2026-12-29 17:05:00",
+      "candidates_found": [
+        {
+          "kind": "attachment",
+          "idx": 0,
+          "label": "国网吉林省电力有限公司代理购电工商业用户电价表-2027年1月.png 下载预览",
+          "url": ""
+        }
+      ],
+      "notes": [],
+      "error": null,
+      "validation": {
+        "status": "passed_pending_visual",
+        "detected_ext": ".png",
+        "pdf_type": null,
+        "page_count": null,
+        "text_length": null,
+        "image_dimensions": "2245x2401",
+        "sha256": "63e76b3b81a0f098f324de5e5493f10534b819133934f20d4c3a37f48619290e",
+        "size_bytes": 625246,
+        "topic_ok": true,
+        "month_ok": true,
+        "region_ok": true,
+        "forbidden_hits": [],
+        "matched_region_keyword": "国网吉林省电力",
+        "preview_paths": [
+          "_previews/19_吉林省_202701_代理购电价格.png"
+        ],
+        "text_snippet": "",
+        "issues": []
+      }
+    },
+    {
+      "seq": 20,
+      "id": "heilongjiang",
+      "region_name": "黑龙江省",
+      "source": "sgcc",
+      "covered_regions": [
+        "黑龙江省"
+      ],
+      "target_month": "2027-01",
+      "status": "downloaded",
+      "article_title": "国网黑龙江省电力有限公司2027年1月代理购电工商业用户电价表",
+      "publish_time": "2026-12-28 23:24:19",
+      "article_url": "https://95598.cn/osgweb/ipSupportDetailItems?releaseInfoId=99c8f8613ac94342885bfc7d188a15cb&partNo=P2019",
+      "download_url": "https://95598.cn/omg-static/99312282350500027578800394456515",
+      "original_filename": "国网黑龙江省电力有限公司2027年1月代理购电工商业用户电价表.pdf",
+      "saved_filename": "20_黑龙江省_202701_代理购电价格.pdf",
+      "saved_path": "raw/20_黑龙江省_202701_代理购电价格.pdf",
+      "file_ext": ".pdf",
+      "format_priority_score": 80,
+      "entry_path": "sgcc_list",
+      "latest_available_title": "国网黑龙江省电力有限公司2027年1月代理购电工商业用户电价表",
+      "latest_available_time": "2026-12-28 23:24:19",
+      "candidates_found": [
+        {
+          "kind": "attachment",
+          "idx": 0,
+          "label": "国网黑龙江省电力有限公司2027年1月代理购电工商业用户电价表.pdf 下载预览",
+          "url": ""
+        }
+      ],
+      "notes": [],
+      "error": null,
+      "validation": {
+        "status": "passed",
+        "detected_ext": ".pdf",
+        "pdf_type": "pdf_text",
+        "page_count": 2,
+        "text_length": 1844,
+        "image_dimensions": null,
+        "sha256": "316f2d96a0315b79de0e662d5eb50f5d9185709648502860d61a558c0f008eda",
+        "size_bytes": 192717,
+        "topic_ok": true,
+        "month_ok": true,
+        "region_ok": true,
+        "forbidden_hits": [],
+        "matched_region_keyword": "国网黑龙江省电力",
+        "preview_paths": [],
+        "text_snippet": "附表1 | 国网黑龙江省电力有限公司代理购电工商业用户电价表 | (执行时间：2027 年1 月1 日-2027 年1 月31 日) | 用电分类 | 电压等级 | 非分时电 | 量电价 | (元/千瓦 | 时) | 其中： | 分时电量电价(元/千瓦时) | 容(需)量电价 | 代理购电 | 价格 | 上网环节 | 线损费用 | 电量输 | 配电价 | 系统运行 | 费用 | 政府性 | 基金及 | 附加 | 尖峰时段 | 高峰时段 | 平时段 | 低谷时段 | 需量电 | 价(元/千 | 瓦·月) | 容量电 | 价(元/ | 千伏 | 安·月) | 计算关系 | —— | 1=2+3+4 | +5+6 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9=1 | 10 | 11 | 12 | 工 | 商 | 业 | 用 | 电 | 单 | 一 | 制 | 不满1 千伏 | 0.780909 | 0.309925 | 0.023589 | 0.2828 | 0.139770 | 0.024825 | 0.935872 | 0.780909 | 0.625947 | 1-10(20)千伏 | 0.770709 | 0.2726 | 0.925672 | 0",
+        "issues": []
+      }
+    },
+    {
+      "seq": 21,
+      "id": "mengdong",
+      "region_name": "内蒙古自治区(东部)",
+      "source": "sgcc",
+      "covered_regions": [
+        "内蒙古自治区(东部)"
+      ],
+      "target_month": "2027-01",
+      "status": "downloaded",
+      "article_title": "2027年1月代理购电工商业用户电价",
+      "publish_time": "2026-12-28 19:31:44",
+      "article_url": "https://95598.cn/osgweb/ipSupportDetailItems?releaseInfoId=99ee346ccd974fb79d96db1b0645578e&partNo=P2019",
+      "download_url": "https://95598.cn/omg-static/99312281943836735386101732938945",
+      "original_filename": "国网内蒙古东部电力有限公司2027年1月代理购电价格公告.pdf",
+      "saved_filename": "21_内蒙古自治区(东部)_202701_代理购电价格.pdf",
+      "saved_path": "raw/21_内蒙古自治区(东部)_202701_代理购电价格.pdf",
+      "file_ext": ".pdf",
+      "format_priority_score": 80,
+      "entry_path": "sgcc_list",
+      "latest_available_title": "2027年1月代理购电工商业用户电价",
+      "latest_available_time": "2026-12-28 19:31:44",
+      "candidates_found": [
+        {
+          "kind": "attachment",
+          "idx": 0,
+          "label": "国网内蒙古东部电力有限公司2027年1月代理购电价格公告.pdf 下载预览",
+          "url": ""
+        }
+      ],
+      "notes": [],
+      "error": null,
+      "validation": {
+        "status": "passed",
+        "detected_ext": ".pdf",
+        "pdf_type": "pdf_text",
+        "page_count": 2,
+        "text_length": 3441,
+        "image_dimensions": null,
+        "sha256": "a3d8250dfbb3fcd6416ed5dd21686d608ba905176e3b8d250710fa0e9fdaf84e",
+        "size_bytes": 175125,
+        "topic_ok": true,
+        "month_ok": true,
+        "region_ok": true,
+        "forbidden_hits": [],
+        "matched_region_keyword": "内蒙古东部",
+        "preview_paths": [],
+        "text_snippet": "国网内蒙古东部电力有限公司代理购电价格公告 | 附件1 | 国网内蒙古东部电力有限公司代理购电工商业用户电价表 | （执行时间：2027 年01 月1 日-2027 年01 月31 日） | 单位：元/千瓦时、元/千瓦·月、元/千伏安·月 | 用电 | 分类 | 电压等级 | 非分时电度 | 电价（元/千 | 瓦时） | 其中： | 分时电度电价（元/千瓦时） | 容（需）量用电价格 | 代理购电 | 价格 | 上网环节 | 线损电价 | 电度输配电价 | 政府性基金及 | 附加 | 系统运行 | 费折价 | 尖峰 | 高峰 | 平时段 | 低谷 | 深谷 | 最大需量 | （元/千瓦 | •月） | 变压器容 | 量 | （元/千 | 伏安·月） | 公式 | - | 1=2+3+4+5+6 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9=1 | 10 | 11 | 12 | 13 | 工商业 | 用电 | 单一 | 制 | 不满1 千伏 | 0.672131 | 0.222791 | 0.015060 | 0.3732 | 0.022425 | 0.038655 | - | 0.823629 | 0.672131 | 0",
+        "issues": []
+      }
+    },
+    {
+      "seq": 22,
+      "id": "shaanxi",
+      "region_name": "陕西省",
+      "source": "sgcc",
+      "covered_regions": [
+        "陕西省(不含榆林地区)",
+        "陕西省(榆林地区)"
+      ],
+      "target_month": "2027-01",
+      "status": "downloaded",
+      "article_title": "2027年1月份代理购电电价",
+      "publish_time": "2026-12-28 21:18:15",
+      "article_url": "https://95598.cn/osgweb/ipSupportDetailItems?releaseInfoId=998cd9ab97294c07bf2f78f3a2b44471&partNo=P2019",
+      "download_url": "https://95598.cn/omg-static/99312290961719924624101455183994",
+      "original_filename": "2027年1月价格公示(1).pdf",
+      "saved_filename": "22_陕西省_202701_代理购电价格.pdf",
+      "saved_path": "raw/22_陕西省_202701_代理购电价格.pdf",
+      "file_ext": ".pdf",
+      "format_priority_score": 80,
+      "entry_path": "sgcc_list",
+      "latest_available_title": "2027年1月份代理购电电价",
+      "latest_available_time": "2026-12-28 21:18:15",
+      "candidates_found": [
+        {
+          "kind": "attachment",
+          "idx": 0,
+          "label": "2027年1月价格公示(1).pdf 下载预览",
+          "url": ""
+        }
+      ],
+      "notes": [],
+      "error": null,
+      "validation": {
+        "status": "passed",
+        "detected_ext": ".pdf",
+        "pdf_type": "pdf_text",
+        "page_count": 5,
+        "text_length": 7354,
+        "image_dimensions": null,
+        "sha256": "03b0df417dde613092c4aed44e6016d8aa7ac1a358d3680451c3571e1bfc3957",
+        "size_bytes": 196702,
+        "topic_ok": true,
+        "month_ok": true,
+        "region_ok": true,
+        "forbidden_hits": [],
+        "matched_region_keyword": "国网陕西省电力",
+        "preview_paths": [],
+        "text_snippet": "国网陕西省电力有限公司代理购电工商业用户电价表（不含榆林地区） | （执行时间：2027 年1 月） | 用电分类 | 电压等级 | 电度用电价 | 格（元/千瓦 | 时） | 其中 | 分时电度用电价格（元/千瓦时） | 容（需）量用电价格 | 代理 | 工商业购电 | 价格 | 上网环 | 节线损 | 电价 | 电度 | 输配 | 电价 | 系统运行费 | 度电折价 | 政府性 | 基金及 | 附加 | 尖峰 | 高峰 | 平时段 | 低谷 | 最大需量 | （元/千瓦·月 | ） | 变压器容量 | （元/千伏安·月 | ） | 一般工商业 | 用电(单一制) | 不满1千伏 | 0.657525 | 0.3156 | 0.0144 | 0.2297 | 0.0715 | 0.026325 | 1.005865 | 0.928445 | 0.657525 | 0.386505 | 1-10(20)千伏 | 0.636025 | 0.2082 | 0.0715 | 0.026325 | 0.984365 | 0.906945 | 0.636025 | 0.365005 | 35千伏 | 0.614525 | 0.",
+        "issues": []
+      }
+    },
+    {
+      "seq": 23,
+      "id": "gansu",
+      "region_name": "甘肃省",
+      "source": "sgcc",
+      "covered_regions": [
+        "甘肃省"
+      ],
+      "target_month": "2027-01",
+      "status": "downloaded",
+      "article_title": "2027年1月份代理购电价格公告",
+      "publish_time": "2026-12-28 00:00:00",
+      "article_url": "https://95598.cn/osgweb/ipSupportDetailItems?releaseInfoId=992679c7b76b44a2b67e21cfce7eff39&partNo=P2019",
+      "download_url": "https://95598.cn/omg-static/99112282020363071724901452436018",
+      "original_filename": "2027年1月份代理购电价格公告.png",
+      "saved_filename": "23_甘肃省_202701_代理购电价格.png",
+      "saved_path": "raw/23_甘肃省_202701_代理购电价格.png",
+      "file_ext": ".png",
+      "format_priority_score": 40,
+      "entry_path": "sgcc_list",
+      "latest_available_title": "2027年1月份代理购电价格公告",
+      "latest_available_time": "2026-12-28 00:00:00",
+      "candidates_found": [
+        {
+          "kind": "attachment",
+          "idx": 0,
+          "label": "2027年1月份代理购电价格公告.png 下载预览",
+          "url": ""
+        }
+      ],
+      "notes": [],
+      "error": null,
+      "validation": {
+        "status": "passed_pending_visual",
+        "detected_ext": ".png",
+        "pdf_type": null,
+        "page_count": null,
+        "text_length": null,
+        "image_dimensions": "2245x2697",
+        "sha256": "fda01a85356aa27ad09a4c9da3513ac3239363d3e64f981dd5d0799c4e2d6a23",
+        "size_bytes": 1260154,
+        "topic_ok": true,
+        "month_ok": true,
+        "region_ok": true,
+        "forbidden_hits": [],
+        "matched_region_keyword": null,
+        "preview_paths": [
+          "_previews/23_甘肃省_202701_代理购电价格.png"
+        ],
+        "text_snippet": "",
+        "issues": []
+      }
+    },
+    {
+      "seq": 24,
+      "id": "qinghai",
+      "region_name": "青海省",
+      "source": "sgcc",
+      "covered_regions": [
+        "青海省"
+      ],
+      "target_month": "2027-01",
+      "status": "downloaded",
+      "article_title": "国网青海省电力公司关于2027年1月代理购电价格的公告",
+      "publish_time": "2026-12-28 20:31:30",
+      "article_url": "https://95598.cn/osgweb/ipSupportDetailItems?releaseInfoId=993d11981bbc4622bbd627c348102815&partNo=P2019",
+      "download_url": "https://95598.cn/omg-static/99312282030766404536201535335018",
+      "original_filename": "国网青海省电力公司关于2027年1月代理购电价格的公告.pdf",
+      "saved_filename": "24_青海省_202701_代理购电价格.pdf",
+      "saved_path": "raw/24_青海省_202701_代理购电价格.pdf",
+      "file_ext": ".pdf",
+      "format_priority_score": 80,
+      "entry_path": "sgcc_list",
+      "latest_available_title": "国网青海省电力公司关于2027年1月代理购电价格的公告",
+      "latest_available_time": "2026-12-28 20:31:30",
+      "candidates_found": [
+        {
+          "kind": "attachment",
+          "idx": 0,
+          "label": "国网青海省电力公司关于2027年1月代理购电价格的公告.pdf 下载预览",
+          "url": ""
+        }
+      ],
+      "notes": [],
+      "error": null,
+      "validation": {
+        "status": "passed",
+        "detected_ext": ".pdf",
+        "pdf_type": "pdf_text",
+        "page_count": 3,
+        "text_length": 2649,
+        "image_dimensions": null,
+        "sha256": "1ff5598b85d9f78d03e6028caa3b740b89d727b749541810156c0a817b578375",
+        "size_bytes": 258701,
+        "topic_ok": true,
+        "month_ok": true,
+        "region_ok": true,
+        "forbidden_hits": [],
+        "matched_region_keyword": "国网青海省电力",
+        "preview_paths": [],
+        "text_snippet": "国网青海省电力公司关于 | 2027 年1 月代理购电价格的公告 | 按照《国家发展改革委关于进一步深化燃煤发电 | 上网电价市场化改革的通知》（发改价格〔2021〕1439 | 号）、《国家发展改革委办公厅关于组织开展电网企 | 业代理购电工作有关事项的通知》 | （发改办价格〔2021〕 | 809 号）和青海省发展和改革委员会《关于青海电网 | 第四监管周期输配电价及有关事项的通知》（青发改 | 价格〔2026〕405 号）、《关于完善我省电网企业代 | 理购电实施细则的通知》（青发改价格〔2023〕328 | 号）规定，电网企业应按要求及时公开代理购电相关 | 信息。经向青海省发展改革委报备，现将2027 年1 | 月代理购电价格公告如下（详见附件）。 | 附件： | 1.国网青海省电力公司代理购电工商业用户电价表 | 2.国网青海省电力公司代理购电价格信息表 | 国网青海省电力公司 | 2026 年12 月28 日 |  | 附件1 | 国网青海省电力公司代理购",
+        "issues": []
+      }
+    },
+    {
+      "seq": 25,
+      "id": "ningxia",
+      "region_name": "宁夏回族自治区",
+      "source": "sgcc",
+      "covered_regions": [
+        "宁夏回族自治区"
+      ],
+      "target_month": "2027-01",
+      "status": "downloaded",
+      "article_title": "代理购电电价表（2027年1月）",
+      "publish_time": "2026-12-28 17:53:15",
+      "article_url": "https://95598.cn/osgweb/ipSupportDetailItems?releaseInfoId=99894d8dae0e400a9c6cc0d8374892ba&partNo=P2019",
+      "download_url": "https://95598.cn/omg-static/99312281765676090026000275439433",
+      "original_filename": "代理购电电价表（2027年1月）.pdf",
+      "saved_filename": "25_宁夏回族自治区_202701_代理购电价格.pdf",
+      "saved_path": "raw/25_宁夏回族自治区_202701_代理购电价格.pdf",
+      "file_ext": ".pdf",
+      "format_priority_score": 65,
+      "entry_path": "sgcc_list",
+      "latest_available_title": "代理购电电价表（2027年1月）",
+      "latest_available_time": "2026-12-28 17:53:15",
+      "candidates_found": [
+        {
+          "kind": "attachment",
+          "idx": 0,
+          "label": "代理购电电价表（2027年1月）.pdf 下载预览",
+          "url": ""
+        }
+      ],
+      "notes": [],
+      "error": null,
+      "validation": {
+        "status": "passed_pending_visual",
+        "detected_ext": ".pdf",
+        "pdf_type": "pdf_scanned",
+        "page_count": 2,
+        "text_length": 0,
+        "image_dimensions": null,
+        "sha256": "4699d070897cc0dbe7b431e8c7ca1beebd113058f06389005bf2555f4b2cafa9",
+        "size_bytes": 941296,
+        "topic_ok": true,
+        "month_ok": true,
+        "region_ok": true,
+        "forbidden_hits": [],
+        "matched_region_keyword": null,
+        "preview_paths": [
+          "_previews/25_宁夏回族自治区_202701_代理购电价格_p1.png",
+          "_previews/25_宁夏回族自治区_202701_代理购电价格_p2.png"
+        ],
+        "text_snippet": " | ",
+        "issues": []
+      }
+    },
+    {
+      "seq": 26,
+      "id": "xinjiang",
+      "region_name": "新疆维吾尔自治区",
+      "source": "sgcc",
+      "covered_regions": [
+        "新疆维吾尔自治区"
+      ],
+      "target_month": "2027-01",
+      "status": "downloaded",
+      "article_title": "2027年1月国网新疆电力有限公司代理购电工商业用户电价表",
+      "publish_time": "2026-12-28 20:42:07",
+      "article_url": "https://95598.cn/osgweb/ipSupportDetailItems?releaseInfoId=997c065dde8049cfa64ed45c74c9a4ce&partNo=P2019",
+      "download_url": "https://95598.cn/omg-static/99312282041991606550201648497866",
+      "original_filename": "2027年1月国网新疆电力有限公司代理购电工商业用户电价表.pdf",
+      "saved_filename": "26_新疆维吾尔自治区_202701_代理购电价格.pdf",
+      "saved_path": "raw/26_新疆维吾尔自治区_202701_代理购电价格.pdf",
+      "file_ext": ".pdf",
+      "format_priority_score": 80,
+      "entry_path": "sgcc_list",
+      "latest_available_title": "2027年1月国网新疆电力有限公司代理购电工商业用户电价表",
+      "latest_available_time": "2026-12-28 20:42:07",
+      "candidates_found": [
+        {
+          "kind": "attachment",
+          "idx": 0,
+          "label": "2027年1月国网新疆电力有限公司代理购电工商业用户电价表.pdf 下载预览",
+          "url": ""
+        }
+      ],
+      "notes": [],
+      "error": null,
+      "validation": {
+        "status": "passed",
+        "detected_ext": ".pdf",
+        "pdf_type": "pdf_text",
+        "page_count": 7,
+        "text_length": 4377,
+        "image_dimensions": null,
+        "sha256": "bafecab8d183ef2b0913cc1abee1043fdb16dae32400e8da8ab9cccd8c918242",
+        "size_bytes": 201971,
+        "topic_ok": true,
+        "month_ok": true,
+        "region_ok": true,
+        "forbidden_hits": [],
+        "matched_region_keyword": "国网新疆电力",
+        "preview_paths": [],
+        "text_snippet": "2027 年1 月国网新疆电力有限公司代理购电工商业用户电价表 |  | 国网新疆电力有限公司代理购电工商业用户电价表 | （执行时间：2027 年1 月1 日-2027 年1 月31 日） | 用电分类 | 电压等级 | 非分时 | 电度电价 | （元/千瓦 | 时） | 其中 | 分时电度电价（元/千瓦时） | 容（需）量用电价格 | 代理购电 | 价格 | 上网环节线 | 损电价 | 电度输配电 | 价 | 政府性基金 | 及附加 | 系统运行费 | 折价 | 尖峰 | 高峰 | 平时段 | 低谷 | 深谷 | 最大需量变压器容 | 量 | （元/千 | 瓦·月） | （元/千 | 伏安·月） | 公式 | - | 1=9 | 2 | 3 | 4 | 5 | 6 | 7=2:尖峰 | +3+4+5+6 | 8=2:高峰 | +3+4+5+6 | 9=2:平时段 | +3+4+5+6 | 10=2:低谷 | +3+4+5+6 | 11=2:深谷 | +3+4+5+6 | 12 | 13 | 工商业 | 用电 | 单一 | 制 | 不满1 千伏 | 0.448288 | 尖峰 | 0.381672 | 高峰 | 0.333963 | 平时",
+        "issues": []
+      }
+    },
+    {
+      "seq": 27,
+      "id": "xizang",
+      "region_name": "西藏自治区",
+      "source": "sgcc",
+      "covered_regions": [
+        "西藏自治区"
+      ],
+      "target_month": "2027-01",
+      "status": "downloaded",
+      "article_title": "国网西藏电力有限公司关于2027年1月份代理购电价格公告",
+      "publish_time": "2026-12-29 12:28:33",
+      "article_url": "https://95598.cn/osgweb/ipSupportDetailItems?releaseInfoId=991439a25aa649a590987f46e42f87fd&partNo=P2019",
+      "download_url": "https://95598.cn/omg-static/99312291504177182104100489131358",
+      "original_filename": "国网西藏电力有限公司关于2027年1月份代理购电价格公告.pdf",
+      "saved_filename": "27_西藏自治区_202701_代理购电价格.pdf",
+      "saved_path": "raw/27_西藏自治区_202701_代理购电价格.pdf",
+      "file_ext": ".pdf",
+      "format_priority_score": 80,
+      "entry_path": "sgcc_list",
+      "latest_available_title": "国网西藏电力有限公司关于2027年1月份代理购电价格公告",
+      "latest_available_time": "2026-12-29 12:28:33",
+      "candidates_found": [
+        {
+          "kind": "attachment",
+          "idx": 0,
+          "label": "国网西藏电力有限公司关于2027年1月份代理购电价格公告.pdf 下载预览",
+          "url": ""
+        }
+      ],
+      "notes": [],
+      "error": null,
+      "validation": {
+        "status": "passed",
+        "detected_ext": ".pdf",
+        "pdf_type": "pdf_text",
+        "page_count": 2,
+        "text_length": 2293,
+        "image_dimensions": null,
+        "sha256": "a1c2b537f3d5b98ab1c5f798859f228798f7d4e6b12f4619e22839b97a2bcbeb",
+        "size_bytes": 207717,
+        "topic_ok": true,
+        "month_ok": true,
+        "region_ok": true,
+        "forbidden_hits": [],
+        "matched_region_keyword": "国网西藏电力",
+        "preview_paths": [],
+        "text_snippet": "国网西藏电力有限公司代理购电工商业用户电价表 | （执行时间：2027 年1 月1 日-2027 年1 月31 日） | 用电分类 | 电压等级 | 非分时电度电价 | （元/千瓦时） | 其中 | 分时电度电价（元/千瓦时） | 容（需）量用电价格 | 代理购电价格上网环节线损 | 折价 | 电度输配电价系统运行费用 | 折价 | 政府性基金及 | 附加 | 尖峰 | 高峰 | 平段 | 低谷 | 深谷 | 最大需量（元/ | 千瓦•月） | 变压器容量 | （元/千伏 | 安·月） | 公式 | — | 1=2+3+4+5+6 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9=1 | 10 | 11 | 12 | 13 | 大工业 | 用电 | 单一制 | 1-10（20）千伏 | 0.685880 | 0.341000 | 0.041330 | 0.3124 | -0.008850 | 0 | 1.241664 | 1.033245 | 0.685880 | / | / | / | / | 35 千伏 | 0.675880 | 0.3024 | 1.223664 | 1.018245 | 0.675880 | / | /",
+        "issues": []
+      }
+    },
+    {
+      "seq": 28,
+      "id": "guangdong",
+      "region_name": "广东省",
+      "source": "csg",
+      "covered_regions": [
+        "广东省(珠三角6市)",
+        "广东省(惠州市)",
+        "广东省(东西两翼地区)",
+        "广东省(粤北山区)"
+      ],
+      "target_month": "2027-01",
+      "status": "downloaded",
+      "article_title": "广东电网有限责任公司关于2027年1月代理购电工商业用户价格的公告",
+      "publish_time": "2026-12-28",
+      "article_url": "https://95598.csg.cn/ucs/sr/info/03/c06263b20bf34df9926edd2a40cb1632/20261228092906/489f93131ebf482d9f043e4aa43cc23a.html",
+      "download_url": "https://95598.csg.cn/ucs/ma/wt/business/downloadFiles?documentId=bmZkd195eF90eWZ3L3Nkay9vc3NGaWxlL2JkNTg5ZDhkZGNhZDQyOTc4OGRkNzNlYTgxNTkwYzBhL1BERg==&documentType=pdf&documentName=downloadFile",
+      "original_filename": "downloadFile.pdf",
+      "saved_filename": "28_广东省_202701_代理购电价格.pdf",
+      "saved_path": "raw/28_广东省_202701_代理购电价格.pdf",
+      "file_ext": ".pdf",
+      "format_priority_score": 80,
+      "entry_path": "csg_api",
+      "latest_available_title": "广东电网有限责任公司关于2027年1月代理购电工商业用户价格的公告",
+      "latest_available_time": "2026-12-28",
+      "candidates_found": [
+        {
+          "label": "广东电网有限责任公司关于2027年1月代理购电工商业用户价格的公告",
+          "url": "https://95598.csg.cn/ucs/ma/wt/business/downloadFiles?documentId=bmZkd195eF90eWZ3L3Nkay9vc3NGaWxlL2JkNTg5ZDhkZGNhZDQyOTc4OGRkNzNlYTgxNTkwYzBhL1BERg==&documentType=pdf&documentName=downloadFile",
+          "hint_ext": ".pdf",
+          "source_kind": "attachment",
+          "priority": 75
+        },
+        {
+          "label": "广东电网有限责任公司关于2027年1月代理购电工商业用户价格的公告",
+          "url": "https://95598.csg.cn/ucs/sr/info/030600/20261228091622/4511809fbd104b7596790b17ac30772b.jpg",
+          "hint_ext": ".jpg",
+          "source_kind": "inline_image",
+          "priority": 35
+        }
+      ],
+      "notes": [],
+      "error": null,
+      "validation": {
+        "status": "passed",
+        "detected_ext": ".pdf",
+        "pdf_type": "pdf_text",
+        "page_count": 5,
+        "text_length": 7912,
+        "image_dimensions": null,
+        "sha256": "3bbe4a38269f040d25b4ba2d1406f90c0f04744e73c21576284c9d0b5203396b",
+        "size_bytes": 138301,
+        "topic_ok": true,
+        "month_ok": true,
+        "region_ok": true,
+        "forbidden_hits": [],
+        "matched_region_keyword": "广东电网",
+        "preview_paths": [],
+        "text_snippet": "广东电网有限责任公司关于2027年1月代理购电工商业用户价格的公告 | 广东省电网企业代理购电工商业用户电价表（珠三角6市） | （执行时间：2027年1月） |                                          单位：分/千瓦时（含税） | 用电分类 | 电压等级 | 电量电价 | 其中 | 分时电量电价（分/千瓦时） | 容（需）量电价 | （分/千瓦 | 时） | 代理购电价格上网环节线损 | 费用折价 | 电量输配电价系统运行费用 | 折价 | 政府性基金及 | 附加 | 尖峰时段 | 高峰时段 | 平时段 | 低谷时段 | 最大需量 | 变压器容量 | （元/千瓦 | ·月） | （元/千伏安·月） | 工商业 | 用电 | 单一制 | 不满1千伏 | 81.516875  | 47.70  | 1.52  | 21.94  | 7.59  | 2.766875 | 170.116875 | 136.636875 | 81.516875 | 32.696875 | / | / | 1-10（20）千伏 | 79.0268",
+        "issues": []
+      }
+    },
+    {
+      "seq": 29,
+      "id": "guangxi",
+      "region_name": "广西壮族自治区",
+      "source": "csg",
+      "covered_regions": [
+        "广西壮族自治区"
+      ],
+      "target_month": "2027-01",
+      "status": "downloaded",
+      "article_title": "2027年1月代理购电相关价格表",
+      "publish_time": "2026-12-28",
+      "article_url": "https://95598.csg.cn/ucs/sr/info/04/6394da157f8349599e1266a7ac502f3f/20261229082618/d561fa9694eb4a2baa5ea688b0f4eab8.html",
+      "download_url": "https://95598.csg.cn/ucs/ma/wt/business/downloadFiles?documentId=bmZkd195eF90eWZ3L3Nkay9vc3NGaWxlLzgzZTU2NjI3MjNjZjRiMjA5MjRhNDJlMzNhNTUwYTA3L1BERg==&documentType=pdf&documentName=downloadFile",
+      "original_filename": "downloadFile.pdf",
+      "saved_filename": "29_广西壮族自治区_202701_代理购电价格.pdf",
+      "saved_path": "raw/29_广西壮族自治区_202701_代理购电价格.pdf",
+      "file_ext": ".pdf",
+      "format_priority_score": 80,
+      "entry_path": "csg_api",
+      "latest_available_title": "2027年1月代理购电相关价格表",
+      "latest_available_time": "2026-12-28",
+      "candidates_found": [
+        {
+          "label": "2027年1月代理购电相关价格表",
+          "url": "https://95598.csg.cn/ucs/ma/wt/business/downloadFiles?documentId=bmZkd195eF90eWZ3L3Nkay9vc3NGaWxlLzgzZTU2NjI3MjNjZjRiMjA5MjRhNDJlMzNhNTUwYTA3L1BERg==&documentType=pdf&documentName=downloadFile",
+          "hint_ext": ".pdf",
+          "source_kind": "attachment",
+          "priority": 75
+        },
+        {
+          "label": "2027年1月代理购电相关价格表",
+          "url": "https://95598.csg.cn/ucs/sr/info/040000/20261229081314/61a0bd0a55ee4ca580ee9bd9e350c019.jpg",
+          "hint_ext": ".jpg",
+          "source_kind": "inline_image",
+          "priority": 35
+        },
+        {
+          "label": "2027年1月代理购电相关价格表",
+          "url": "https://95598.csg.cn/ucs/sr/info/040000/20261229081411/823c167ff4ec43498cae2687f0159948.jpg",
+          "hint_ext": ".jpg",
+          "source_kind": "inline_image",
+          "priority": 35
+        },
+        {
+          "label": "2027年1月代理购电相关价格表",
+          "url": "https://95598.csg.cn/ucs/sr/info/040000/20261229081422/90f06bc649b14b9a83ab70f0faa1d291.jpg",
+          "hint_ext": ".jpg",
+          "source_kind": "inline_image",
+          "priority": 35
+        }
+      ],
+      "notes": [],
+      "error": null,
+      "validation": {
+        "status": "passed",
+        "detected_ext": ".pdf",
+        "pdf_type": "pdf_text",
+        "page_count": 3,
+        "text_length": 2420,
+        "image_dimensions": null,
+        "sha256": "e335a0253d1bc5ae846f94e1417b8348f1bf932fa93df8482b6abd6e8751db29",
+        "size_bytes": 119083,
+        "topic_ok": true,
+        "month_ok": true,
+        "region_ok": true,
+        "forbidden_hits": [],
+        "matched_region_keyword": "广西电网",
+        "preview_paths": [],
+        "text_snippet": "广西电网有限责任公司代理购电工商业用户电价表 | （执行时间：2027年1月） | 用电分类 | 电压等级 | 电量电价 | （元/千瓦时） | 其中： | 分时电量电价（元/千瓦时） | 容（需）量电价 | 代理购电价格 | 上网环节线损 | 费用 | 输配电价 | 系统运行费用 | 政府性基金及 | 附加 | 高峰时段 | 平时段 | 低谷时段 | 最大需量 | 变压器容量 | （元/千瓦· | 月） | （元/千伏安 | ·月） | 工商业用电 | 单一制 | 不满1千伏 | 0.803126  | 0.409485  | 0.019159  | 0.260600  | 0.062557  | 0.051325  | 0.998679  | 0.803126  | 0.607573  | 1~10(20)千伏 | 0.789626  | 0.247100  | 0.051325  | 0.985179  | 0.789626  | 0.594073  | 35千伏 | 0.772126  | 0.229600  | 0.051325  | 0.967679  | 0.7721",
+        "issues": []
+      }
+    },
+    {
+      "seq": 30,
+      "id": "yunnan",
+      "region_name": "云南省",
+      "source": "csg",
+      "covered_regions": [
+        "云南省"
+      ],
+      "target_month": "2027-01",
+      "status": "not_published_yet",
+      "article_title": null,
+      "publish_time": null,
+      "article_url": null,
+      "download_url": null,
+      "original_filename": null,
+      "saved_filename": null,
+      "saved_path": null,
+      "file_ext": null,
+      "format_priority_score": 0,
+      "entry_path": "csg_api",
+      "latest_available_title": "云南电网有限责任公司2026年12月代理购电工商业用户电价表",
+      "latest_available_time": "2026-11-27",
+      "candidates_found": [],
+      "notes": [
+        "No matching 2027-01 proxy price item on CSG API (checked 16 items; latest proxy item: 云南电网有限责任公司2026年12月代理购电工商业用户电价表 [2026-11-27])"
+      ],
+      "error": null,
+      "validation": {
+        "status": "skipped",
+        "detected_ext": null,
+        "pdf_type": null,
+        "page_count": null,
+        "text_length": null,
+        "image_dimensions": null,
+        "sha256": null,
+        "size_bytes": 0,
+        "topic_ok": null,
+        "month_ok": null,
+        "region_ok": null,
+        "forbidden_hits": [],
+        "matched_region_keyword": null,
+        "preview_paths": [],
+        "text_snippet": "",
+        "issues": []
+      }
+    },
+    {
+      "seq": 31,
+      "id": "guizhou",
+      "region_name": "贵州省",
+      "source": "csg",
+      "covered_regions": [
+        "贵州省"
+      ],
+      "target_month": "2027-01",
+      "status": "downloaded",
+      "article_title": "贵州电网有限责任公司2027年1月代理购电用户电价公告",
+      "publish_time": "2026-12-28",
+      "article_url": "https://95598.csg.cn/ucs/sr/info/06/a8d3146e14ed41d1ae18c8a7547c3cdc/20261228013248/695afbb7f54f45c49a8735e2bcf78b62.html",
+      "download_url": "https://95598.csg.cn/ucs/ma/wt/business/downloadFiles?documentId=bmZkd195eF90eWZ3L3Nkay9vc3NGaWxlLzVmMmJkNmJmOGJjNTQ2ZjFiZDlmNGExODA2Nzc4N2RhL1BERg==&documentType=pdf&documentName=downloadFile",
+      "original_filename": "downloadFile.pdf",
+      "saved_filename": "31_贵州省_202701_代理购电价格.pdf",
+      "saved_path": "raw/31_贵州省_202701_代理购电价格.pdf",
+      "file_ext": ".pdf",
+      "format_priority_score": 80,
+      "entry_path": "csg_api",
+      "latest_available_title": "贵州电网有限责任公司2027年1月代理购电用户电价公告",
+      "latest_available_time": "2026-12-28",
+      "candidates_found": [
+        {
+          "label": "贵州电网有限责任公司2027年1月代理购电用户电价公告",
+          "url": "https://95598.csg.cn/ucs/ma/wt/business/downloadFiles?documentId=bmZkd195eF90eWZ3L3Nkay9vc3NGaWxlLzVmMmJkNmJmOGJjNTQ2ZjFiZDlmNGExODA2Nzc4N2RhL1BERg==&documentType=pdf&documentName=downloadFile",
+          "hint_ext": ".pdf",
+          "source_kind": "attachment",
+          "priority": 75
+        }
+      ],
+      "notes": [],
+      "error": null,
+      "validation": {
+        "status": "passed",
+        "detected_ext": ".pdf",
+        "pdf_type": "pdf_text",
+        "page_count": 6,
+        "text_length": 2916,
+        "image_dimensions": null,
+        "sha256": "1bc3f7a59885a8befe9ecc07e42f14b970a01d2b422ff3842062fc25fe3b1c3d",
+        "size_bytes": 124314,
+        "topic_ok": true,
+        "month_ok": true,
+        "region_ok": true,
+        "forbidden_hits": [],
+        "matched_region_keyword": "贵州电网",
+        "preview_paths": [],
+        "text_snippet": "1 | 贵州电网有限责任公司2027 年1 月代理购电 | 用户电价公告 | 为贯彻落实《国家发展改革委关于进一步深化燃煤发电上网 | 电价市场化改革的通知》（发改价格〔2021〕1439 号）文件精 | 神，根据《国家发展改革委办公厅关于组织开展电网企业代理购 | 电工作有关事项的通知》（发改办价格〔2021〕809 号）《省发 | 展改革委关于完善峰谷分时电价机制有关事项的通知》（黔发改 | 价格〔2023〕481 号）《省发展改革委关于进一步组织做好电网 | 企业代理购电工作有关事项的通知》（黔发改价格〔2023〕497 | 号）《省发展改革委关于进一步优化电网企业代理购电有关事项 | 的补充通知》（黔发改价格〔2026〕54 号）《省发展改革委关 | 于补充完善峰谷分时电价有关事项的通知》（黔发改价格〔2026〕 | 47 号）《省发展改革委关于第四监管周期贵州电网输配电价有 | 关事项的通知》（黔发改价格〔2026〕421 号）等要求",
+        "issues": []
+      }
+    },
+    {
+      "seq": 32,
+      "id": "hainan",
+      "region_name": "海南省",
+      "source": "csg",
+      "covered_regions": [
+        "海南省"
+      ],
+      "target_month": "2027-01",
+      "status": "downloaded",
+      "article_title": "海南电网有限责任公司代理购电工商业用户电价表（2027年1月）",
+      "publish_time": "2026-12-28",
+      "article_url": "https://95598.csg.cn/ucs/ma/wt/business/downloadFiles?documentId=bmZkd195eF90eWZ3L3Nkay9vc3NGaWxlL2ZhMjg3NzY5MTVlZDQ3MDA5YTMyZGQzOWRiYzVjZTkyL1BERg==&documentType=pdf&documentName=downloadFile",
+      "download_url": "https://95598.csg.cn/ucs/ma/wt/business/downloadFiles?documentId=bmZkd195eF90eWZ3L3Nkay9vc3NGaWxlL2ZhMjg3NzY5MTVlZDQ3MDA5YTMyZGQzOWRiYzVjZTkyL1BERg==&documentType=pdf&documentName=downloadFile",
+      "original_filename": "downloadFile.pdf",
+      "saved_filename": "32_海南省_202701_代理购电价格.pdf",
+      "saved_path": "raw/32_海南省_202701_代理购电价格.pdf",
+      "file_ext": ".pdf",
+      "format_priority_score": 80,
+      "entry_path": "csg_api",
+      "latest_available_title": "海南电网有限责任公司代理购电工商业用户电价表（2027年1月）",
+      "latest_available_time": "2026-12-28",
+      "candidates_found": [
+        {
+          "label": "海南电网有限责任公司代理购电工商业用户电价表（2027年1月）",
+          "url": "https://95598.csg.cn/ucs/ma/wt/business/downloadFiles?documentId=bmZkd195eF90eWZ3L3Nkay9vc3NGaWxlL2ZhMjg3NzY5MTVlZDQ3MDA5YTMyZGQzOWRiYzVjZTkyL1BERg==&documentType=pdf&documentName=downloadFile",
+          "hint_ext": ".pdf",
+          "source_kind": "attachment",
+          "priority": 70
+        }
+      ],
+      "notes": [],
+      "error": null,
+      "validation": {
+        "status": "passed",
+        "detected_ext": ".pdf",
+        "pdf_type": "pdf_text",
+        "page_count": 2,
+        "text_length": 2874,
+        "image_dimensions": null,
+        "sha256": "77321a3bd18829ba7a960f5dc8a4ebff07bc91c12428203057e5d755ad4763e3",
+        "size_bytes": 128167,
+        "topic_ok": true,
+        "month_ok": true,
+        "region_ok": true,
+        "forbidden_hits": [],
+        "matched_region_keyword": "海南电网",
+        "preview_paths": [],
+        "text_snippet": "海南电网有限责任公司代理购电工商业用户电价表 | （执行时间：2027 年1 月） | 用电分类 | 电压等级 | 电度用电 | 价格 | （元/千瓦时） | 其中 | 分时电度用电价格（元/千瓦时） | 容（需）量电价 | 代理购电 | 价格 | 电度输 | 配电价 | 系统运行 | 费用折价 | 上网环节 | 线损电价 | 政府性基金及 | 附加 | 高峰时段 | 平时段 | 低谷时段 | 需量电价 | （元/千瓦·月） | 容量电价 | （元/千伏安·月） | 工 | 商 | 业 | 及 | 其 | 他 | 用 | 电 | 100 千伏 | 安以下 | （单一制, | 含行政事 | 业单位办 | 公场所用 | 电） | 不满1 千伏 | 0.799590 | 0.401475 | 0.2553 | 0.094841 | 0.021149 | 0.026825 | 1.080623 | 0.799590 | 0.558705 | - | - | 1-10 千伏 | 0.776690 | 0.401475 | 0.2324 | 0.094841 | 0.021149 | 0.026825 | 1.057723 | 0.776690",
+        "issues": []
+      }
+    },
+    {
+      "seq": 33,
+      "id": "shenzhen",
+      "region_name": "深圳市",
+      "source": "csg",
+      "covered_regions": [
+        "深圳",
+        "深圳(深汕特别合作区)"
+      ],
+      "target_month": "2027-01",
+      "status": "downloaded",
+      "article_title": "深圳供电局有限公司2027年1月代理购电价格",
+      "publish_time": "2026-12-28",
+      "article_url": "https://95598.csg.cn/ucs/ma/wt/business/downloadFiles?documentId=bmZkd195eF90eWZ3L3Nkay9vc3NGaWxlLzIzYzYwZGRlYjc4ZDQ4NjI5ZDcyMjIxZTFjMjEzNDg4L1BERg==&documentType=pdf&documentName=downloadFile",
+      "download_url": "https://95598.csg.cn/ucs/ma/wt/business/downloadFiles?documentId=bmZkd195eF90eWZ3L3Nkay9vc3NGaWxlLzIzYzYwZGRlYjc4ZDQ4NjI5ZDcyMjIxZTFjMjEzNDg4L1BERg==&documentType=pdf&documentName=downloadFile",
+      "original_filename": "downloadFile.pdf",
+      "saved_filename": "33_深圳市_202701_代理购电价格.pdf",
+      "saved_path": "raw/33_深圳市_202701_代理购电价格.pdf",
+      "file_ext": ".pdf",
+      "format_priority_score": 80,
+      "entry_path": "csg_api",
+      "latest_available_title": "深圳供电局有限公司2027年1月代理购电价格",
+      "latest_available_time": "2026-12-28",
+      "candidates_found": [
+        {
+          "label": "深圳供电局有限公司2027年1月代理购电价格",
+          "url": "https://95598.csg.cn/ucs/ma/wt/business/downloadFiles?documentId=bmZkd195eF90eWZ3L3Nkay9vc3NGaWxlLzIzYzYwZGRlYjc4ZDQ4NjI5ZDcyMjIxZTFjMjEzNDg4L1BERg==&documentType=pdf&documentName=downloadFile",
+          "hint_ext": ".pdf",
+          "source_kind": "attachment",
+          "priority": 70
+        }
+      ],
+      "notes": [],
+      "error": null,
+      "validation": {
+        "status": "passed",
+        "detected_ext": ".pdf",
+        "pdf_type": "pdf_text",
+        "page_count": 3,
+        "text_length": 5813,
+        "image_dimensions": null,
+        "sha256": "5ba54cc4aaa324d1a14b6856d57867eeb578afbe80ce9647207d939bed0e7558",
+        "size_bytes": 126507,
+        "topic_ok": true,
+        "month_ok": true,
+        "region_ok": true,
+        "forbidden_hits": [],
+        "matched_region_keyword": "深圳供电局",
+        "preview_paths": [],
+        "text_snippet": "表1-1  深圳供电局有限公司代理购电工商业用户电价表（深圳市） | （执行时间：2027年1月） |  单位：分/千瓦时（含税） | 用电类别 | 电量电价 | 其中 | 分时电量电价（分/千瓦时） | 容（需）量电价 | （分/千瓦时）代理购电价格电量输配电价系统运行费用 | 折价 | 政府性基金及 | 附加 | 尖峰时段 | 高峰时段 | 平时段 | 低谷时段 | 最大需量 | 变压器容量 | （元/千瓦·月） | （元/千伏安·月） | 一、工商业用电 | (101至3000kVA) | 10千伏高供低计 | (380V/220V计量) | 250kW·h及以下／千伏安·月 | 78.596875  | 47.70  | 20.54 | 7.59  | 2.766875 | 147.246875 | 118.346875 | 78.596875 | 28.526875 | 46.0  | 22.0  | 250kW·h以上／千伏安·月 | 76.596875  | 47.70  | 18.54 | 7.59  | 2.766875 | 145.2",
+        "issues": []
+      }
+    },
+    {
+      "seq": 34,
+      "id": "mengxi",
+      "region_name": "内蒙古自治区(西部)",
+      "source": "mengxi",
+      "covered_regions": [
+        "内蒙古自治区(西部)/蒙西"
+      ],
+      "target_month": "2027-01",
+      "status": "downloaded",
+      "article_title": "内蒙古电力（集团）有限责任公司代理购电工商业用户电价表（执行时间：2027年1月）",
+      "publish_time": "",
+      "article_url": "https://www.zxbq.gov.cn/zxbq/zwgk/zfxxgk/fdzdgknr/tzgg/2026123010110377186/index.html",
+      "download_url": "https://www.zxbq.gov.cn/zxbq/zwgk/zfxxgk/fdzdgknr/tzgg/2026123010110377186/2026123010094276634.jpg; https://www.zxbq.gov.cn/zxbq/zwgk/zfxxgk/fdzdgknr/tzgg/2026123010110377186/2026123010094281900.jpg; https://www.zxbq.gov.cn/zxbq/zwgk/zfxxgk/fdzdgknr/tzgg/2026123010110377186/2026123010094213637.jpg; https://www.zxbq.gov.cn/zxbq/zwgk/zfxxgk/fdzdgknr/tzgg/2026123010110377186/2026123010094394296.jpg",
+      "original_filename": "4_images_bundled.pdf",
+      "saved_filename": "34_内蒙古自治区(西部)_202701_代理购电价格.pdf",
+      "saved_path": "raw/34_内蒙古自治区(西部)_202701_代理购电价格.pdf",
+      "file_ext": ".pdf",
+      "format_priority_score": 65,
+      "entry_path": "mengxi_www.zxbq.gov.cn",
+      "latest_available_title": "内蒙古电力（集团）有限责任公司代理购电工商业用户电价表（执行时间：2027年1月）",
+      "latest_available_time": "",
+      "candidates_found": [
+        {
+          "label": "内蒙古电力（集团）有限责任公司代理购电工商业用户电价表（执行时间：2027年1月）",
+          "url": "https://www.zxbq.gov.cn/zxbq/zwgk/zfxxgk/fdzdgknr/tzgg/2026123010110377186/2026123010094276634.jpg",
+          "hint_ext": ".jpg",
+          "source_kind": "inline_image",
+          "priority": 37
+        },
+        {
+          "label": "内蒙古电力（集团）有限责任公司代理购电工商业用户电价表（执行时间：2027年1月）",
+          "url": "https://www.zxbq.gov.cn/zxbq/zwgk/zfxxgk/fdzdgknr/tzgg/2026123010110377186/2026123010094281900.jpg",
+          "hint_ext": ".jpg",
+          "source_kind": "inline_image",
+          "priority": 37
+        },
+        {
+          "label": "内蒙古电力（集团）有限责任公司代理购电工商业用户电价表（执行时间：2027年1月）",
+          "url": "https://www.zxbq.gov.cn/zxbq/zwgk/zfxxgk/fdzdgknr/tzgg/2026123010110377186/2026123010094213637.jpg",
+          "hint_ext": ".jpg",
+          "source_kind": "inline_image",
+          "priority": 37
+        },
+        {
+          "label": "内蒙古电力（集团）有限责任公司代理购电工商业用户电价表（执行时间：2027年1月）",
+          "url": "https://www.zxbq.gov.cn/zxbq/zwgk/zfxxgk/fdzdgknr/tzgg/2026123010110377186/2026123010094394296.jpg",
+          "hint_ext": ".jpg",
+          "source_kind": "inline_image",
+          "priority": 37
+        }
+      ],
+      "notes": [
+        "Official municipal portal (www.zxbq.gov.cn) republication of Mengxi unified tariff; losslessly bundled 4 sequential original images into 1 multi-page PDF",
+        "fgw.wuhai.gov.cn: not published yet (latest: 内蒙古电力集团乌海供电公司关于2026年12月工商业电力客户代理购电价格公告 [2026-12-03])"
+      ],
+      "error": null,
+      "validation": {
+        "status": "passed_pending_visual",
+        "detected_ext": ".pdf",
+        "pdf_type": "pdf_scanned",
+        "page_count": 4,
+        "text_length": 0,
+        "image_dimensions": null,
+        "sha256": "6aa9bf2381a3c9bbe98ffed961d75ddd67ab9e40fc7730cd2e7ee2feb1746f9a",
+        "size_bytes": 2184681,
+        "topic_ok": true,
+        "month_ok": true,
+        "region_ok": true,
+        "forbidden_hits": [],
+        "matched_region_keyword": "内蒙古电力",
+        "preview_paths": [
+          "_previews/34_内蒙古自治区(西部)_202701_代理购电价格_p1.png",
+          "_previews/34_内蒙古自治区(西部)_202701_代理购电价格_p2.png"
+        ],
+        "text_snippet": " |  |  | ",
+        "issues": []
+      }
+    }
+  ]
+}
