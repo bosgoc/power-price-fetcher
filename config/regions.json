@@ -1,0 +1,351 @@
+[
+  {
+    "seq": 1,
+    "id": "beijing",
+    "name": "北京市",
+    "source": "sgcc",
+    "portal_label": "北京",
+    "covered_regions": ["北京市"],
+    "expected_keywords": ["北京", "国网北京市电力"],
+    "forbidden_keywords": ["国网上海市电力", "国网天津市电力", "国网河北省电力", "国网冀北电力"]
+  },
+  {
+    "seq": 2,
+    "id": "tianjin",
+    "name": "天津市",
+    "source": "sgcc",
+    "portal_label": "天津",
+    "covered_regions": ["天津市"],
+    "expected_keywords": ["天津", "国网天津市电力"],
+    "forbidden_keywords": ["国网北京市电力", "国网河北省电力", "国网冀北电力"]
+  },
+  {
+    "seq": 3,
+    "id": "hebei",
+    "name": "河北省",
+    "source": "sgcc",
+    "portal_label": "河北",
+    "covered_regions": ["河北省"],
+    "expected_keywords": ["国网河北省电力", "河北南网", "河北省", "河北"],
+    "forbidden_keywords": ["国网冀北电力", "冀北电力有限公司"]
+  },
+  {
+    "seq": 4,
+    "id": "jibei",
+    "name": "冀北",
+    "source": "sgcc",
+    "portal_label": "冀北",
+    "covered_regions": ["冀北"],
+    "expected_keywords": ["国网冀北电力", "冀北电力", "冀北"],
+    "forbidden_keywords": ["国网河北省电力"]
+  },
+  {
+    "seq": 5,
+    "id": "shanxi",
+    "name": "山西省",
+    "source": "sgcc",
+    "portal_label": "山西",
+    "covered_regions": ["山西省"],
+    "expected_keywords": ["国网山西省电力", "山西电力", "山西省", "山西"],
+    "forbidden_keywords": ["国网陕西省电力", "陕西省电力"]
+  },
+  {
+    "seq": 6,
+    "id": "shandong",
+    "name": "山东省",
+    "source": "sgcc",
+    "portal_label": "山东",
+    "covered_regions": ["山东省"],
+    "expected_keywords": ["国网山东省电力", "山东电力", "山东省", "山东"],
+    "forbidden_keywords": ["国网山西省电力", "国网江苏省电力", "国网河南省电力"]
+  },
+  {
+    "seq": 7,
+    "id": "shanghai",
+    "name": "上海市",
+    "source": "sgcc",
+    "portal_label": "上海",
+    "covered_regions": ["上海市"],
+    "expected_keywords": ["国网上海市电力", "上海市", "上海"],
+    "forbidden_keywords": ["国网江苏省电力", "国网浙江省电力", "国网北京市电力"]
+  },
+  {
+    "seq": 8,
+    "id": "jiangsu",
+    "name": "江苏省",
+    "source": "sgcc",
+    "portal_label": "江苏",
+    "covered_regions": ["江苏省"],
+    "expected_keywords": ["国网江苏省电力", "江苏电力", "江苏省", "江苏"],
+    "forbidden_keywords": ["国网江西省电力", "国网浙江省电力", "国网上海市电力"]
+  },
+  {
+    "seq": 9,
+    "id": "zhejiang",
+    "name": "浙江省",
+    "source": "sgcc",
+    "portal_label": "浙江",
+    "covered_regions": ["浙江省"],
+    "expected_keywords": ["国网浙江省电力", "浙江电力", "浙江省", "浙江"],
+    "forbidden_keywords": ["国网江苏省电力", "国网上海市电力", "国网福建省电力"]
+  },
+  {
+    "seq": 10,
+    "id": "anhui",
+    "name": "安徽省",
+    "source": "sgcc",
+    "portal_label": "安徽",
+    "covered_regions": ["安徽省"],
+    "expected_keywords": ["国网安徽省电力", "安徽电力", "安徽省", "安徽"],
+    "forbidden_keywords": ["国网江苏省电力", "国网湖北省电力", "国网浙江省电力"]
+  },
+  {
+    "seq": 11,
+    "id": "fujian",
+    "name": "福建省",
+    "source": "sgcc",
+    "portal_label": "福建",
+    "covered_regions": ["福建省"],
+    "expected_keywords": ["国网福建省电力", "福建电力", "福建省", "福建"],
+    "forbidden_keywords": ["国网浙江省电力", "国网江西省电力", "广东电网有限责任公司"]
+  },
+  {
+    "seq": 12,
+    "id": "hubei",
+    "name": "湖北省",
+    "source": "sgcc",
+    "portal_label": "湖北",
+    "covered_regions": ["湖北省"],
+    "expected_keywords": ["国网湖北省电力", "湖北电力", "湖北省", "湖北"],
+    "forbidden_keywords": ["国网湖南省电力", "国网河南省电力", "国网安徽省电力"]
+  },
+  {
+    "seq": 13,
+    "id": "hunan",
+    "name": "湖南省",
+    "source": "sgcc",
+    "portal_label": "湖南",
+    "covered_regions": ["湖南省"],
+    "expected_keywords": ["国网湖南省电力", "湖南电力", "湖南省", "湖南"],
+    "forbidden_keywords": ["国网湖北省电力", "国网江西省电力", "国网河南省电力"]
+  },
+  {
+    "seq": 14,
+    "id": "henan",
+    "name": "河南省",
+    "source": "sgcc",
+    "portal_label": "河南",
+    "covered_regions": ["河南省"],
+    "expected_keywords": ["国网河南省电力", "河南电力", "河南省", "河南"],
+    "forbidden_keywords": ["国网河北省电力", "国网湖北省电力", "国网湖南省电力"]
+  },
+  {
+    "seq": 15,
+    "id": "jiangxi",
+    "name": "江西省",
+    "source": "sgcc",
+    "portal_label": "江西",
+    "covered_regions": ["江西省"],
+    "expected_keywords": ["国网江西省电力", "江西电力", "江西省", "江西"],
+    "forbidden_keywords": ["国网江苏省电力", "国网湖南省电力", "国网福建省电力"]
+  },
+  {
+    "seq": 16,
+    "id": "sichuan",
+    "name": "四川省",
+    "source": "sgcc",
+    "portal_label": "四川",
+    "covered_regions": ["四川省"],
+    "expected_keywords": ["国网四川省电力", "四川电力", "四川省", "四川"],
+    "forbidden_keywords": ["国网重庆市电力", "国网甘肃省电力", "国网西藏电力"]
+  },
+  {
+    "seq": 17,
+    "id": "chongqing",
+    "name": "重庆市",
+    "source": "sgcc",
+    "portal_label": "重庆",
+    "covered_regions": ["重庆市"],
+    "expected_keywords": ["国网重庆市电力", "重庆电力", "重庆市", "重庆"],
+    "forbidden_keywords": ["国网四川省电力", "贵州电网有限责任公司"]
+  },
+  {
+    "seq": 18,
+    "id": "liaoning",
+    "name": "辽宁省",
+    "source": "sgcc",
+    "portal_label": "辽宁",
+    "covered_regions": ["辽宁省"],
+    "expected_keywords": ["国网辽宁省电力", "辽宁电力", "辽宁省", "辽宁"],
+    "forbidden_keywords": ["国网吉林省电力", "国网黑龙江省电力"]
+  },
+  {
+    "seq": 19,
+    "id": "jilin",
+    "name": "吉林省",
+    "source": "sgcc",
+    "portal_label": "吉林",
+    "covered_regions": ["吉林省"],
+    "expected_keywords": ["国网吉林省电力", "吉林电力", "吉林省", "吉林"],
+    "forbidden_keywords": ["国网辽宁省电力", "国网黑龙江省电力"]
+  },
+  {
+    "seq": 20,
+    "id": "heilongjiang",
+    "name": "黑龙江省",
+    "source": "sgcc",
+    "portal_label": "黑龙江",
+    "covered_regions": ["黑龙江省"],
+    "expected_keywords": ["国网黑龙江省电力", "黑龙江电力", "黑龙江省", "黑龙江"],
+    "forbidden_keywords": ["国网吉林省电力", "国网辽宁省电力"]
+  },
+  {
+    "seq": 21,
+    "id": "mengdong",
+    "name": "内蒙古自治区(东部)",
+    "source": "sgcc",
+    "portal_label": "内蒙",
+    "covered_regions": ["内蒙古自治区(东部)"],
+    "expected_keywords": ["内蒙古东部", "蒙东"],
+    "forbidden_keywords": ["内蒙古电力（集团）", "内蒙古电力(集团)", "蒙西电网"]
+  },
+  {
+    "seq": 22,
+    "id": "shaanxi",
+    "name": "陕西省",
+    "source": "sgcc",
+    "portal_label": "陕西",
+    "covered_regions": ["陕西省(不含榆林地区)", "陕西省(榆林地区)"],
+    "expected_keywords": ["国网陕西省电力", "陕西电力", "陕西电网", "陕西省", "陕西"],
+    "forbidden_keywords": ["国网山西省电力", "山西省电力"]
+  },
+  {
+    "seq": 23,
+    "id": "gansu",
+    "name": "甘肃省",
+    "source": "sgcc",
+    "portal_label": "甘肃",
+    "covered_regions": ["甘肃省"],
+    "expected_keywords": ["国网甘肃省电力", "甘肃电力", "甘肃省", "甘肃"],
+    "forbidden_keywords": ["国网青海省电力", "国网宁夏电力", "国网陕西省电力"]
+  },
+  {
+    "seq": 24,
+    "id": "qinghai",
+    "name": "青海省",
+    "source": "sgcc",
+    "portal_label": "青海",
+    "covered_regions": ["青海省"],
+    "expected_keywords": ["国网青海省电力", "青海电力", "青海省", "青海"],
+    "forbidden_keywords": ["国网甘肃省电力", "国网宁夏电力", "国网西藏电力"]
+  },
+  {
+    "seq": 25,
+    "id": "ningxia",
+    "name": "宁夏回族自治区",
+    "source": "sgcc",
+    "portal_label": "宁夏",
+    "covered_regions": ["宁夏回族自治区"],
+    "expected_keywords": ["国网宁夏电力", "宁夏电力", "宁夏回族自治区", "宁夏"],
+    "forbidden_keywords": ["国网甘肃省电力", "国网青海省电力", "国网陕西省电力"]
+  },
+  {
+    "seq": 26,
+    "id": "xinjiang",
+    "name": "新疆维吾尔自治区",
+    "source": "sgcc",
+    "portal_label": "新疆",
+    "covered_regions": ["新疆维吾尔自治区"],
+    "expected_keywords": ["国网新疆电力", "新疆电力", "新疆维吾尔自治区", "新疆"],
+    "forbidden_keywords": ["国网青海省电力", "国网甘肃省电力", "国网西藏电力"]
+  },
+  {
+    "seq": 27,
+    "id": "xizang",
+    "name": "西藏自治区",
+    "source": "sgcc",
+    "portal_label": "西藏",
+    "covered_regions": ["西藏自治区"],
+    "expected_keywords": ["国网西藏电力", "西藏电力", "西藏自治区", "西藏"],
+    "forbidden_keywords": ["国网青海省电力", "国网四川省电力", "国网新疆电力"]
+  },
+  {
+    "seq": 28,
+    "id": "guangdong",
+    "name": "广东省",
+    "source": "csg",
+    "area_code": "03",
+    "covered_regions": [
+      "广东省(珠三角6市)",
+      "广东省(惠州市)",
+      "广东省(东西两翼地区)",
+      "广东省(粤北山区)"
+    ],
+    "expected_keywords": ["广东电网", "珠三角", "广东省"],
+    "forbidden_keywords": ["深圳供电局有限公司", "广西电网有限责任公司"]
+  },
+  {
+    "seq": 29,
+    "id": "guangxi",
+    "name": "广西壮族自治区",
+    "source": "csg",
+    "area_code": "04",
+    "covered_regions": ["广西壮族自治区"],
+    "expected_keywords": ["广西电网", "广西壮族自治区", "广西"],
+    "forbidden_keywords": ["广东电网有限责任公司", "贵州电网有限责任公司", "云南电网有限责任公司"]
+  },
+  {
+    "seq": 30,
+    "id": "yunnan",
+    "name": "云南省",
+    "source": "csg",
+    "area_code": "05",
+    "covered_regions": ["云南省"],
+    "expected_keywords": ["云南电网", "云南省", "云南"],
+    "forbidden_keywords": ["贵州电网有限责任公司", "广西电网有限责任公司"]
+  },
+  {
+    "seq": 31,
+    "id": "guizhou",
+    "name": "贵州省",
+    "source": "csg",
+    "area_code": "06",
+    "covered_regions": ["贵州省"],
+    "expected_keywords": ["贵州电网", "贵州省", "贵州"],
+    "forbidden_keywords": ["国网重庆市电力", "重庆市电力", "云南电网有限责任公司"]
+  },
+  {
+    "seq": 32,
+    "id": "hainan",
+    "name": "海南省",
+    "source": "csg",
+    "area_code": "07",
+    "covered_regions": ["海南省"],
+    "expected_keywords": ["海南电网", "海南省", "海南"],
+    "forbidden_keywords": ["广东电网有限责任公司", "广西电网有限责任公司"]
+  },
+  {
+    "seq": 33,
+    "id": "shenzhen",
+    "name": "深圳市",
+    "source": "csg",
+    "area_code": "09",
+    "covered_regions": ["深圳", "深圳(深汕特别合作区)"],
+    "expected_keywords": ["深圳供电局", "深圳市", "深汕"],
+    "forbidden_keywords": ["广西电网有限责任公司", "海南电网有限责任公司"]
+  },
+  {
+    "seq": 34,
+    "id": "mengxi",
+    "name": "内蒙古自治区(西部)",
+    "source": "mengxi",
+    "list_url": "https://fgw.wuhai.gov.cn/fgw/507589/507597/index.html",
+    "list_urls": [
+      "https://fgw.wuhai.gov.cn/fgw/507589/507597/index.html",
+      "https://www.zxbq.gov.cn/zxbq/zwgk/zfxxgk/fdzdgknr/tzgg/index.html"
+    ],
+    "covered_regions": ["内蒙古自治区(西部)/蒙西"],
+    "expected_keywords": ["内蒙古电力", "蒙西", "乌海供电"],
+    "forbidden_keywords": ["内蒙古东部", "国网蒙东"]
+  }
+]
